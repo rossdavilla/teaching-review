@@ -1,0 +1,1113 @@
+{
+ "month": "2026-12",
+ "label": "Dec 2026",
+ "window": {
+  "since": "2026-10-25",
+  "until": "2026-12-03"
+ },
+ "stats": {
+  "new": 254,
+  "abstracts": 221,
+  "flagged": 92,
+  "journals": 21,
+  "junk": 60
+ },
+ "items": [
+  {
+   "doi": "10.1037/pspi0000537",
+   "category": "priority",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L13 Dissolution and Loss",
+   "finding": "Twelve-year prospective study of 368 different-sex newlywed couples, who supplied six clusters of predictors within six months of marriage: each spouse's relationship satisfaction, each spouse's individual vulnerabilities, the couple's observed adaptive behavior, and socioeconomic risk. Over the next 12 years, 39% divorced. Preregistered Bayesian structural equation models and survival analyses showed every baseline risk factor predicted divorce on its own, in the expected direction. But with all predictors entered simultaneously, only wives' individual vulnerabilities still predicted divorce. Adaptive communication behaviors attenuated the risk those vulnerabilities carried rather than predicting divorce directly. The best model explained 34% of the variance in divorce.",
+   "why": "This is the strongest divorce-prediction study in the window and it reorders your <b>PAIR Project</b> slides. Your lecture treats argument style and communication as the engine of divorce. Here communication survives only as a <b>buffer</b> on what spouses brought in with them — and the individual vulnerabilities that did the predicting were the wives'. It also gives you a number for the whole lecture: a third of divorce risk is already visible in the first six months of marriage.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspa0000501",
+   "category": "priority",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L3 Attraction",
+   "finding": "Six experiments — lab (N = 795), online (N = 2,681) and field (N = 457) — documenting what the authors call dissimilarity pessimism: people systematically underestimate how much dissimilar others want to connect with them. It held across dissimilarity in age, race, personality, job type and sociocultural background. Two processes travelled with it: greater uncertainty about the other person's interest than about one's own, and spontaneous thoughts about the interaction skewing negative when imagining how the partner would see them. Crucially, the pessimism predicted whom people chose to approach. A field experiment with Mystery Minds found it even among employees who had opted in to meeting dissimilar colleagues and said they welcomed the conversation.",
+   "why": "Your <b>homophily</b> slide explains similarity-seeking as similarity being rewarding. This supplies a third mechanism your slides don't have: people avoid dissimilar others because they <b>wrongly believe the feeling isn't mutual</b> — not from disinterest and not from lack of opportunity, the two explanations the literature usually offers. The opt-in field result is the detail that makes it teachable: even people who signed up for the conversation got it wrong.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/17456916261487989",
+   "category": "priority",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L7 Friendship",
+   "finding": "A Perspectives on Psychological Science synthesis arguing that the public-health framing of loneliness obscures a distinction the evidence supports. Chronic loneliness, especially paired with social isolation, is tied to impaired social functioning and psychiatric risk. Acute loneliness looks different: the author reviews evidence that it enhances social attention, affiliative motivation and readiness for interpersonal synchrony, and may support introspection and social cognition. The conclusion is that loneliness is not inherently pathological and that separating acute from chronic states matters for clinical practice and public discourse. This is a conceptual synthesis of existing frameworks rather than new data.",
+   "why": "Your <b>Loneliness Traits</b> slide and the “rates of loneliness are increasing” framing treat loneliness as a deficit throughout. This gives you the counterweight, and it is a genuinely good lecture turn: acute loneliness is the <b>signal that gets you to go find people</b>, which is why it sharpens social attention. Pair it with your Overcoming Loneliness slide — the interventions there are aimed at chronic loneliness, and saying so makes them make more sense.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/02654075261499759",
+   "category": "priority",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L6 Interdependence",
+   "finding": "Nationally representative New Zealand panel data collected 2012–2024, using propensity score matching to compare 1,260 people who became parents with 1,260 matched controls who did not, equated on key socio-demographics and on baseline wellbeing and relationship quality. Parenthood brought small wellbeing benefits: matched controls showed small steady declines in life satisfaction and rising psychological distress, while new parents sustained higher life satisfaction for two years before converging with controls by year four. New parents also avoided the increase in distress. On the relationship side, both groups showed significant declines in relationship satisfaction that did not differ, but new parents reported significantly stronger increases in conflict over the following four years.",
+   "why": "Your <b>“Kids really kill the mood”</b> slide attributes the satisfaction decline to children. With matched controls the satisfaction decline is <b>not unique to parenthood</b> — childless couples declined just as much. What is unique to new parents is rising <b>conflict</b>. That's a real correction to one of the lecture's most memorable lines, and it sharpens it rather than deleting it: the mechanism is conflict, not satisfaction.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/01461672261504853",
+   "category": "priority",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L6 Interdependence",
+   "finding": "Five independent studies (N = 1,997) on exchange orientation — the tendency to expect direct reciprocity in relationships — and why it costs couples. Reduced <i>felt</i> gratitude consistently mediated the link between higher exchange orientation and lower romantic relationship satisfaction, for both the self and the partner, and it emerged at both between-person and within-person levels, cross-sectionally and longitudinally. Mediation through <i>expressed</i> gratitude was less consistent, and indebtedness generally failed to account for the link at all. The authors frame it as relational benefits being perceived as running ledgers of obligation rather than spontaneous expressions of care.",
+   "why": "This is the most direct hit on your <b>Social Exchange Theory</b> slides in the window. You teach the rewards/costs ledger as the descriptive model of how relationships work. This shows that <b>treating it as a ledger is itself corrosive</b>, and names the mechanism: it starves gratitude. Note the asymmetry worth putting on the slide — it is gratitude <i>felt</i>, not gratitude <i>expressed</i>, that carries the effect, and indebtedness does nothing.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/fam0001547",
+   "category": "priority",
+   "courses": [
+    "PSY157",
+    "PSY175"
+   ],
+   "lectures": "L1 Intro to Intimate Relationships",
+   "finding": "Up to eight waves of longitudinal cohort data from bisexual young women (N = 390 across waves) who identified as bisexual in at least two consecutive waves. Multilevel models tested concurrent and lagged associations between relationship involvement, relationship quality, partner gender and mental health. Relationship involvement itself was not significantly associated with depression or suicidal ideation, concurrently or lagged. What did matter was quality and partner gender: at the between-person level, participants reporting higher relationship support on average reported lower depressive symptoms, and those more often partnered with a woman reported lower depressive symptoms and lower suicidal ideation.",
+   "why": "Your opening lecture sells relationships hard — <b>“Intimate relationships save lives!”</b> Being in one did nothing for depression or suicidal ideation in this population; <b>support</b> and <b>partner gender</b> did. That's the cleanest available correction to the “relationship status is protective” framing, it arrives in your first lecture rather than late in the term, and it sets up the LGBT+ relationships topic you advertise on the syllabus slide.",
+   "caution": null
+  },
+  {
+   "doi": "10.1080/0092623x.2026.2765775",
+   "category": "priority",
+   "courses": [
+    "PSY157",
+    "PSY175"
+   ],
+   "lectures": "L14 Maintaining and Repairing Relationships",
+   "finding": "A randomized controlled trial of Emotionally Focused Couple Therapy with 70 heterosexual Spanish-speaking couples in relationship distress, drawn from Argentina, Costa Rica, Guatemala, Mexico and Spain, randomly assigned to EFCT (8–20 sessions) or a wait-list control. Repeated assessments tracked sexual dissatisfaction and romantic attachment insecurity. EFCT produced a small but statistically significant overall reduction in sexual dissatisfaction, with no significant difference by sex. Greater attachment anxiety and avoidance were tied to higher sexual dissatisfaction both as stable between-person differences and as session-to-session within-person fluctuations. In APIM analyses, actor attachment anxiety and avoidance predicted sexual dissatisfaction; partner attachment did not.",
+   "why": "You teach four therapy modalities and <b>EFCT</b> is the one whose mechanism you state outright — it targets attachment insecurity. This is an actual RCT of it, outside the usual North American samples, and the honest headline is that the effect on sexual dissatisfaction was <b>small</b>. The authors' own conclusion is that EFCT may need pairing with interventions aimed directly at sexual functioning, which is a useful caveat to add where your slide currently presents the two-stage model without an effect size.",
+   "caution": "The sexual-dissatisfaction effect was small, and the sex-stratified results are exploratory — the authors say so. 70 couples is modest for an RCT."
+  },
+  {
+   "doi": "10.1007/s10508-026-03577-0",
+   "category": "priority",
+   "courses": [
+    "PSY157",
+    "PSY175"
+   ],
+   "lectures": "L9 Sexuality",
+   "finding": "Sequential explanatory mixed-methods study in Spanish schools combining self-administered questionnaires (n = 649) with seven focus groups (n = 164), examining how pornography consumption shapes adolescents' sexual perceptions, attitudes and practices by age of onset, frequency, means of access and perceived realism. Consumption started early and was motivated mainly by masturbation and by learning, with high exposure to unsolicited content arriving through social networks and other non-specific digital environments. Quantitatively, higher consumption frequency correlated with greater perceived realism, normalization of unequal sexual dynamics, and imitation of practices without explicit consent. Some adolescents recognized the content as fictional, but idealized representations, performance demands and little critical reflection on consent or violence persisted.",
+   "why": "Your slides already say <b>25% of teens watch porn to learn about sex</b> and that “porn is becoming the new sex education.” This is the study that puts numbers and adolescent voices behind that line, and it adds the variable your slide is missing: <b>perceived realism</b> rises with frequency, and realism is what carries over into imitating practices without consent. It also strengthens your Curbing the Effects of Porn slide by naming media literacy as the intervention.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspp0000620",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L13 Dissolution and Loss",
+   "finding": "Preregistered multisample longitudinal study of 1,306 divorcees and 1,150 bereaved partners drawn from nationally representative panels in the Netherlands (N = 12,551), Germany (N = 10,830) and China (N = 28,628), analysed with growth mixture modelling. Four life-satisfaction trajectories and three mental-health trajectories emerged for each event. Recovery and resilience were the most common trajectories across both events, both outcomes and all three samples — that is, most people did not follow a prolonged-distress path. Among personality factors, neuroticism was the most consistent predictor of a lower likelihood of belonging to a resilience trajectory.",
+   "why": "Your slide gives one number: <b>distress from divorce lasts 3–4 years</b>. That is an average over trajectories that look nothing alike. Replacing it with “most people recover or never dip much; a minority stay distressed, and neuroticism is what distinguishes them” is both more accurate and more useful, and it gives you a reason to be careful with the <b>“remarry!”</b> slide — remarriage is observational, and resilience was already the modal path.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspp0000622",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L8 Love",
+   "finding": "Longitudinal study spanning seven waves over 2.5 years with 1,717 participants (69.6% women, aged 18–40, M = 26.5), half single and half partnered at baseline, testing how entering or ending a committed relationship predicts change in attachment anxiety and avoidance. Multilevel piecewise models separated selection, anticipation and socialization effects. Avoidant people were less likely to enter new relationships (selection), and avoidance declined before partnering (anticipation). Both dimensions then shifted with the transition: anxiety fell after partnering and rose after separation, while avoidance dipped temporarily after separation before gradually rising. Subjective event perceptions such as valence and predictability showed only limited moderation.",
+   "why": "Your <b>Changing Attachment</b> slide asserts that styles can change but offers no mechanism or timescale. This gives you both: the change is driven by the <b>social role transition itself</b>, within months, and it is bidirectional — partnering lowers anxiety, separation raises it. The selection effect is worth a line too, since it complicates the causal story: avoidant people were less likely to partner in the first place.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspp0000625",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L7 Friendship",
+   "finding": "Two nationally representative longitudinal datasets — the Netherlands (N = 16,732, ages 16–75) and Germany (N = 12,167, ages 42–84) — used to examine social and emotional loneliness separately rather than as one construct. Local structural equation modelling within latent measurement models tested whether rank-order stability varied by age, and second-order latent growth models tested age moderation of mean-level change for each facet. Measurement invariance held across age groups and time points. Results showed no evidence of age-related differences in the developmental trajectories of either facet, and rank-order stability was low to moderate relative to broader personality characteristics.",
+   "why": "Two things for your loneliness slides. First, loneliness splits into <b>social</b> (too few ties) and <b>emotional</b> (no close tie) facets, a distinction your slide doesn't make but that your “average # of friends but superficial friendships” bullet is implicitly describing. Second, the low rank-order stability says loneliness behaves <b>less like a trait</b> than your Loneliness Traits slide implies — which lines up with the acute/chronic item above.",
+   "caution": null
+  },
+  {
+   "doi": "10.1111/pere.70101",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L4 Social Cognition",
+   "finding": "136 mixed-gender couples (N = 272) dating an average of 16 months reported their own ideal partner preferences, their perceptions of their partner's ideals, and their relationship satisfaction. Actor-Partner Interdependence Models separated perceived similarity (alignment between one's own ideals and one's perception of the partner's ideals) from accuracy (alignment between that perception and what the partner actually reported). Perceived similarity predicted both one's own and one's partner's relationship satisfaction. Accuracy did not predict satisfaction at all, though exploratory analyses found that believing oneself to be accurate about one's partner was associated with greater satisfaction.",
+   "why": "Your <b>Accuracy of Partner Perceptions</b> slide pairs “couples over-perceive similarity” with a list of accuracy failures, which reads as though the over-perception is a problem. Here the over-perception is what predicts satisfaction and <b>actual accuracy predicts nothing</b>. That reframes the slide to sit alongside your positive-illusions material rather than against it.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspp0000617",
+   "category": "updates",
+   "courses": [
+    "PSY157",
+    "PSY170"
+   ],
+   "lectures": "L4 Social Cognition",
+   "finding": "Four studies reconciling a dispute about whether narcissistic admiration really tracks inflated self-views. The authors separate unanimated self-enhancement (generally positive self-views) from anchored self-enhancement (overestimation relative to an objective benchmark). Study 1, a simulation, showed the relation between admiration and anchored inflation depends on self-knowledge — paradoxically, some accuracy is required for anchored self-enhancement to appear at all. Study 2 (N = 1,035) manipulated self-knowledge experimentally and found greater accuracy strengthened the admiration–self-enhancement link. Study 3 (N = 454) showed longitudinally that narcissists' self-views rise over time through biased cue-based inference. Study 4, an individual-participant meta-analysis (N = 4,950), found admiration tied to anchored self-enhancement of cognitive ability at typical levels of self-knowledge.",
+   "why": "Recent work had cast doubt on whether narcissists actually overestimate themselves. This reinstates it, and adds a mechanism your <b>Partner Feedback & Narcissism</b> slide can use: self-views <b>rise over time</b> through biased inference from cues, rather than starting inflated. It also explains why narcissists need extreme praise — they are anchored to real feedback and bending it upward, so ordinary praise doesn't move the anchor far enough.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspa0000502",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L8 Love",
+   "finding": "Nine studies (N = 4,101) comparing the disclosure of morality flaws (dishonest, unfair), competence flaws (unintelligent, incapable) and sociability flaws (cold, introverted). Morality disclosures reduced both affective trust and actual trust decisions relative to competence and sociability disclosures (Studies 1–4). Competence and sociability disclosures increased trust relative to refusing to disclose; morality disclosures did not (Studies 5–6). The effect was mediated by the belief that people with moral flaws have fewer positive intentions toward others, and the negative signal offset the usual benefit of choosing to disclose (Study 7). Morality disclosures stopped being penalized when the immoral act helped the participant (Study 8) or when the participant disclosed a moral flaw too (Study 9).",
+   "why": "Your <b>Developing 3 Factors of Love</b> slide prescribes <b>progressive self-disclosure</b> as the route to intimacy, without distinguishing what gets disclosed. This says the domain decides the outcome: owning up to being cold or incompetent builds trust, owning up to being dishonest costs it — unless the other person reciprocates with a moral flaw of their own. That last condition is the practical note for a counseling slide.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspa0000506",
+   "category": "updates",
+   "courses": [
+    "PSY157",
+    "PSY170"
+   ],
+   "lectures": "L10 Stresses and Strains",
+   "finding": "Nine studies across seven world regions on manipulative crying. Studies 1a–1d (N = 2,297) asked participants about real-life experiences of being manipulated with crying and of using crying to manipulate. Crocodile tears were widespread but relatively infrequent, occurred mostly in close relationships, and usually aimed to elicit compassion or guilt. Women, younger participants, people higher in Machiavellianism and psychopathy, and participants from lower-trust countries reported more frequent use, though Study 1c gave inconclusive evidence on gender. Reported use travelled with intense expressive behaviour — exaggerated facial expressions, face touching, loud vocalizations — confirmed in Study 1d with video recordings. Studies 2a–2d (N = 4,908) found crying was judged most “crocodile” when it involved high-intensity behaviour <i>without</i> tears, and that combination improved detection of fake crying.",
+   "why": "Your <b>Detecting Lies</b> slides end on truth bias and the finding that 0% of participants caught friends lying about finances. This is a rare case where there is an actual <b>detectable cue</b>: intense expressive behaviour with no tears. It also gives you a deception channel your lecture doesn't cover at all, and it sits right next to your Dark Triad material in PSY170.",
+   "caution": null
+  },
+  {
+   "doi": "10.1111/pere.70093",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L14 Maintaining and Repairing Relationships",
+   "finding": "Four daily diary studies (N = 512 couples) in which both partners reported relational self-expansion and relationship satisfaction across 21 consecutive days, analysed with dyadic response surface analysis to test whether partners need to <i>match</i> on self-expansion for its benefits to appear. They do not. There was no evidence that matching in daily fluctuations of self-expansion, or matching in sustained high self-expansion over time, predicted greater satisfaction. Couples reporting higher self-expansion reported higher satisfaction, and actor effects were consistently stronger than partner effects. Novel to this work: daily satisfaction was lower only when self-expansion was low, with moderate and high levels yielding similar satisfaction.",
+   "why": "Relevant to your maintenance slides in two ways. The matching intuition — which your Triangular Theory slide applies to passion, intimacy and commitment — does <b>not</b> extend to self-expansion. And the shape of the effect is a <b>floor, not a dose-response</b>: you need to clear a low bar, after which more novelty buys nothing. That is a cleaner prescription than “increase novelty” for the counseling slide.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/fam0001563",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L6 Interdependence",
+   "finding": "Two-year longitudinal study of newlyweds testing the temporal relation between felt power and oppositional behaviour — blaming a partner, making passive-aggressive comments — during conflict. Prior theory supported competing predictions in both directions, and prior evidence was cross-sectional. Here a person's feelings of power predicted declines in both their own and their partner's opposition over time. Opposition did not predict changes in either partner's feelings of power. The authors read this as support for theories holding that power <i>decreases</i> oppositional behaviour, and suggest that addressing either or both partners' sense of power may reduce opposition during conflict.",
+   "why": "Power is absent from your interdependence slides, which frame staying and leaving entirely through CL and CLALT. This adds a variable that is both a <b>cause and a lever</b>: feeling powerless predicts opposing your partner, not the reverse, and it works across the dyad — one partner's sense of power lowered the <i>other's</i> opposition. Useful alongside the “why do people stay in abusive relationships” slide.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspa0000504",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L7 Friendship",
+   "finding": "Four studies distinguishing spatially proximal senses (touch, taste) from distal senses (sight, hearing) and testing whether sharing an experience through a more proximal sense both reflects and creates social closeness. Study 1 confirmed people associate the senses with different spatial distances and assume partners sensing the same object simultaneously must be physically closer when the sense is proximal. Study 2 found people preferred to share distal-sense experiences with socially distant others and proximal-sense experiences with close others. Study 3 found they expected proximal-sense sharing to produce more closeness. In Study 4, participants evaluated products either by touching them or only seeing them alongside a stranger, with physical distance held constant — those in the touch condition felt closer to each other.",
+   "why": "Your <b>Physical Support</b> slide explains touch physiologically: lower cortisol, more endorphins and oxytocin. This gives you a second, purely perceptual route — <b>touching the same object as someone else</b> creates closeness even with no contact between people and distance held constant. It also predicts something your slide doesn't: who you'll want to share a meal with versus a concert.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/02654075261504932",
+   "category": "updates",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L7 Friendship",
+   "finding": "Study of 340 underrepresented college students at a predominantly White institution, testing whether social support relative to social strain from parents, friends and natural mentors during college predicted mental health in early adulthood. The authors compared the usual stress-buffering approach with a novel ratio approach. Path analyses found that social support did <i>not</i> buffer the negative impact of social strain on later mental health. In a separate model, the ratio of support to strain during college was negatively associated with depression and loneliness and positively associated with global self-worth, flourishing and life satisfaction in early adulthood.",
+   "why": "Your <b>Importance of Social Support</b> slide treats perceived support as the quantity that matters. The buffering model your lecture implies did not hold here; what predicted outcomes was support <b>relative to strain</b> from the same people. That is a real change to the message: a supportive friend who is also a major source of strain nets out differently than the support count suggests, which connects directly to your CARRP evaluation exercise.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/17456916261482029",
+   "category": "updates",
+   "courses": [
+    "PSY157",
+    "PSY170"
+   ],
+   "lectures": "L6 Interdependence",
+   "finding": "A Perspectives review asking why women across the world perform more household labour than men and yet most women judge the arrangement fair. It evaluates three evolutionary accounts — tracing fairness to evolved preferences for norm abidance, for equitable distributions, and for equal distributions — and argues all three fail, because each assumes only impartial distributions can be judged fair. The authors propose instead that divisions of household labour are judged fair when justified by a shared ideology specifying social roles and their tasks, in this case a gender ideology. Such an ideology gains currency by solving the coordination problem that household members face: partners must perform complementary tasks that fit together. Only ideologies whose prescribed distribution leaves no party worse off than their outside options achieve cultural success.",
+   "why": "This is a direct challenge to the arithmetic on your <b>rewards vs. costs</b> slides. Social Exchange predicts that a partner carrying a disproportionate share of costs becomes dissatisfied. Most women in this situation report it as <b>fair</b> — and the proposed reason is that fairness judgments run through a shared ideology that assigns roles, not through a tally. Note the boundary condition, which keeps the exchange logic alive: the arrangement must still beat each partner's outside options, i.e. your CLALT.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/rev0000660",
+   "category": "updates",
+   "courses": [
+    "PSY157",
+    "PSY170",
+    "PSY175"
+   ],
+   "lectures": "L2 Research Methods",
+   "finding": "A Psychological Review argument that the dominant method for analysing couple data is statistically untenable. Most dyadic research uses the standard reciprocal design — parallel predictor and outcome measures from both partners — and analyses it with the actor-partner interdependence model, which nests individuals within dyads and uses variance partialing to estimate separate actor and partner effects. The author argues dyads are two-person nests and therefore lack the degrees of freedom for independent within-dyad variation, rendering such data wholly non-independent at the individual level and making discrete actor and partner effects unidentifiable. The variance exists only in dyad sums and differences, which vary from dyad to dyad. The paper calls for reanalysis of prior findings and recommends designs and analyses that decompose variability at the between-dyad level.",
+   "why": "Worth knowing before you teach correlational methods, and worth knowing about <b>this very report</b>: a dozen items below are APIM studies, including several of the strongest ones. If the argument holds, their actor/partner splits are not interpretable even though the overall dyad-level associations survive. For your methods lecture this is a live example of a <b>standard method being challenged</b> rather than a textbook rule, and it pairs well with your correlation-vs-causation slides.",
+   "caution": "This is a single theoretical paper, not a consensus. Expect rebuttals. Flag it as contested rather than settled, and note that it does not invalidate dyad-level findings — only the actor/partner decomposition."
+  },
+  {
+   "doi": "10.1007/s10508-026-03556-5",
+   "category": "updates",
+   "courses": [
+    "PSY157",
+    "PSY175"
+   ],
+   "lectures": "L9 Sexuality",
+   "finding": "Cross-sectional study of 3,607 women and men aged 18–35 in Spain, designed to measure violent pornography consumption with an instrument that minimizes social desirability, then modelled with multinomial logistic regression controlling for consumption frequency and social desirability. In the past year 84.6% of men and 45.2% of women had viewed pornography, and 82.2% of men and 74.4% of women had viewed violent pornography. Sexual orientation predicted viewing degrading or humiliating content without physical violence (OR 1.92 for gay/bisexual men, 2.36 for lesbian/bisexual women) and content with physical violence (2.38 and 3.15). Higher social desirability predicted <i>lower</i> reported consumption of violent content, which is the measurement point. In women the orientation effects were explained by consumption frequency; in men they were not.",
+   "why": "Your <b>Sex in Porn</b> slide asks how sex is portrayed but has no prevalence figure for violent content. These numbers are the kind students remember, and the social-desirability result is the methodological lesson attached: the more image-conscious the respondent, the <b>less</b> violent consumption they reported — which means the usual single-item surveys undercount it. That connects straight back to the bogus-pipeline material in Lecture 2.",
+   "caution": null
+  },
+  {
+   "doi": "10.1111/pere.70104",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L13 Dissolution and Loss",
+   "finding": "Three studies (combined N = 1,058 US Americans) on what single people believe about the finances of partnering. People in relationships tend to be better off financially through income pooling, joint purchase savings and cheaper leisure habits. Across studies, participants — especially men — endorsed the belief that relationships <i>cost</i> money. Those beliefs were negatively linked to relationship readiness and to intent to find a partner within six months. The beliefs proved malleable: when participants were induced to focus on the financial advantages of partnering (Studies 2 and 3), their belief in the costliness of relationships weakened, with a small condition effect on higher relationship readiness and intent to partner.",
+   "why": "Your <b>Decreasing Marriage Rates</b> slide names financial independence as the #1 predictor and notes the steepest drops among low-income men. This adds the psychology underneath it: singles hold a <b>factually wrong belief</b> that partnering costs money, men more than women, and it predicts not looking for a partner. That it shifted with a brief manipulation makes it a good in-class demonstration.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/02654075261502481",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L14 Maintaining and Repairing Relationships",
+   "finding": "Two-step cluster analysis of 261 people reporting on a current or previous cycling relationship — a committed partnership that dissolved and reunited at least once — compared against each other and against 161 non-cyclers. Three qualitatively different clusters emerged. A “Deliberate” other-seeking group had no contact with the cycling partner during long splits and actively sought alternatives. An “Exclusive” cluster had short splits, frequent communication with the partner but no physical intimacy, no other-seeking, and the highest relational certainty. An “Uncertain” other-seeking cluster had short splits with outreach to alternatives despite continued sexual intimacy and contact with the cycling partner; this group had the highest uncertainty and the most dysfunctional relationships, and largely drove the overall cycler/non-cycler differences. Psychological aggression was the only variable distinguishing all three cycling groups from non-cyclers.",
+   "why": "This is useful precisely because it dissolves a stereotype. On-again-off-again couples are usually taught as a single dysfunctional type; here <b>one of three groups drove nearly all the dysfunction</b>, and the most “exclusive” cyclers had the highest certainty of anyone. Good material for the repair half of your lecture, and a clean illustration of why operationalization matters.",
+   "caution": null
+  },
+  {
+   "doi": "10.1111/pere.70096",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L7 Friendship",
+   "finding": "Study of perceptions of funniness and humor styles in 185 naturally occurring friendship groups (N = 740), analysed within the Social Relations Model. Friends showed modest consensus about each other's humor styles and funniness, indicating humor is observable enough to generate shared impressions. At the same time, substantial perceiver and relationship variance showed humor judgments are also shaped by individual tendencies and by the dynamics of particular friendships. Self-other agreement and assumed similarity appeared across humor styles. Adaptive humor styles and general funniness were associated with greater friendship satisfaction, while aggressive and self-defeating humor were associated with poorer friendship quality.",
+   "why": "Your <b>Defining Friendship</b> slides list “fun companionship” first among the universal rules of friendship but never unpack it. This does: funniness is partly real and partly in the eye of the particular friendship, and the <b>style</b> matters more than the amount — aggressive and self-defeating humor tracked worse friendships. It also gives you a concrete use for the 3 C's slide.",
+   "caution": null
+  },
+  {
+   "doi": "10.1111/pere.70097",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L5 Communication",
+   "finding": "Development and validation of the Crying in Romantic Relationships Questionnaire across three studies in Polish and UK samples (N = 849), grounded in the social glue model of tears. A preliminary study collected descriptions of real situations in which people might cry in front of a partner, which generated the item pool. Study 1 found the questionnaire comprises five factors, each a distinct type of crying: relationship discomfort, relationship comfort, other-oriented concern, emotion regulation, and manipulation. Study 2 confirmed the five-dimensional structure and good psychometric properties.",
+   "why": "Your <b>Nonverbal Communication</b> and <b>Paralanguage</b> slides are mostly placeholders. Crying is a high-salience channel with no coverage in the lecture, and the finding that gives it teaching value is that <b>five distinct things</b> are happening under one behaviour — including crying from comfort, which students will not predict. Pairs naturally with the crocodile tears item under Lecture 10.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/01461672261502633",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L7 Friendship",
+   "finding": "Fourteen-day daily diary study of 287 undergraduate drinkers testing whether drinking with others versus alone, and time spent with romantic partners and friends, relate to satisfaction, meaning in life and psychological richness. Multilevel modelling found social drinking was associated with greater happiness, meaning and richness that evening; solitary drinking was not. Time with a romantic partner was associated with greater meaning and richness that evening, and time with casual friends with richness. Multilevel structural equation modelling showed increases in self-expansion and belongingness, and decreases in loneliness, partially mediated the association between social drinking and these outcomes.",
+   "why": "A rare study on your students' actual Friday nights, and the mediators are all constructs you already teach: <b>self-expansion, belongingness and loneliness</b>. The teachable contrast is social versus solitary — the alcohol was constant and only the company moved the outcomes, which supports your friendship material rather than the drinking.",
+   "caution": "Correlational daily-diary data in a single undergraduate sample, so this cannot speak to the effects of drinking itself — only to the company."
+  },
+  {
+   "doi": "10.1177/02654075261508552",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L5 Communication",
+   "finding": "Analysis of 101 videos of dyadic conversations between unacquainted women, either younger (20–31), older (69–80), or mixed in age, testing whether a responder's motor following — aligning movement with the speaker — relates to the speaker's perceived closeness and expressivity. Motor following was coded from video, expressivity through behavioural coding, closeness by self-report. Contrary to the hypotheses, responders' motor following was not significantly associated with speakers' perceived closeness or expressivity. Exploratory analyses with age as a moderator found that among older but not younger speakers, greater motor following was associated with higher perceived closeness. As predicted, participants' own closeness was linked to their own expression of thoughts and feelings, and unexpectedly, expressivity was linked to their own motor following.",
+   "why": "Your <b>Mimicry</b> slide treats movement matching as straightforwardly building rapport. The main effect here was <b>null</b>, and the association appeared only for older speakers. Worth using as the caveat on that slide, and as an example of a preregistered-style hypothesis not panning out — which is hard to find teaching material for.",
+   "caution": "The age moderation was exploratory, not predicted, and 101 dyads of women only. Treat the moderation as a lead rather than a finding."
+  },
+  {
+   "doi": "10.1177/01461672261496741",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L4 Social Cognition",
+   "finding": "Generalized round-robin study in which 403 unacquainted participants (74.3% female, M age 23.3) interacted and then judged how much they liked others, how much they were liked, and how much they believed others liked each other — a replication and extension of Kenny et al. (1996). Analyses using the Triadic Social Relations Model found judges somewhat agreed on who is liked and who likes whom, had some insight into who is generally liked and who likes whom, and relied on perceived reciprocity and assumed agreement as heuristics, both of which were partially true. Beyond this, others were more accurate about how much one is liked than one was oneself, while one's own and others' perceptions of how much one is liked aligned to a degree.",
+   "why": "Your lecture covers first impressions and attributions but stops at the dyad. This extends it to the <b>triad</b> — reading who likes whom among other people — and lands on a point that pairs with your advice-support slide in Lecture 7: <b>others knew how liked you were better than you did</b>. The heuristics people used (assume it's reciprocal, assume everyone agrees) are also partially valid, which is a nice counterweight to a lecture otherwise full of bias.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/02654075261500167",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L8 Love",
+   "finding": "Preregistered 14-day daily experience study of 100 couples examining links between daily non-relationship stress — heavy workload, financial problems, conflict with colleagues — and feelings of love, passion and intimacy. The authors predicted both actor and partner effects, at both between-person and within-person levels, controlling for daily mood, relationship duration and prior-day levels of the outcome. Confirmatory models found only one of these: a person's own greater non-relationship stress predicted their own lower love, passion and intimacy. Partner effects did not emerge.",
+   "why": "Your <b>Triangular Theory</b> slides explain the decline of passion and intimacy in terms of the relationship's own trajectory. This says stress from entirely outside the relationship moves all three components <b>within the same day</b>, which is a useful reframe for the counseling slide: sometimes the answer is not more novelty but less workload. The absent partner effects are worth stating too — stress did not spill onto the other person's feelings of love.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/02654075261503337",
+   "category": "examples",
+   "courses": [
+    "PSY157"
+   ],
+   "lectures": "L8 Love",
+   "finding": "Fourteen-day daily diary study testing whether anxiously and avoidantly attached people need different types of partner support to regulate daily negative emotion, and how those perceptions relate to daily eating. Highly anxious people reported less use of cognitive reappraisal than less anxious people, while attachment avoidance was unrelated to reappraisal. Both anxiety and avoidance were associated with greater negative affect, and reappraisal use was associated with less of it: on days when reappraisal was high, negative affect was lower. On days when general support received was high, reappraisal and post-support positive mood were also high. Eating was not associated with perceived support but was negatively associated with stress and negative affect. The matching hypothesis failed — pairing support type to attachment style did not interact to predict reappraisal.",
+   "why": "Your <b>Changing Attachment</b> slides promise treatments tailored to preoccupied versus dismissing attachment. The tailoring did not matter here; <b>general support worked for everyone</b>. That is a deflationary but genuinely useful result for a lecture that otherwise implies style-specific prescriptions.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001430",
+   "category": "priority",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L4 Motivation · L5 Engagement",
+   "finding": "Four studies testing whether the <i>order</i> of a day's tasks changes engagement, independent of how meaningful the tasks are overall. The authors formalize an “engagement cascade” with agent-based modelling, then test it on NASA and Russian Space Agency crew members in an intensive longitudinal study (Study 1), an experience-sampling field experiment with full-time employees (Study 2), and two controlled lab experiments with undergraduates (Study 3 and its supplement). The decreasing sequence — doing the day's most meaningful tasks early and concentrated — produced higher daily engagement, and in turn higher daily performance, than increasing, inverted-U, or U-shaped sequences. Total task meaningfulness was held constant across sequences, so the effect is ordering, not content.",
+   "why": "Your <b>Job Characteristics Model</b> slides treat task significance as a property of the job: enrich the task and engagement follows. This says the <b>same set of tasks</b> produces different engagement depending on the order you do them in, which is a lever your lecture does not currently offer. It also gives your <b>Flow</b> slide a practical rule students can apply to their own study schedule: front-load the meaningful work, do not save it as a reward.",
+   "caution": null
+  },
+  {
+   "doi": "10.1016/j.leaqua.2026.102010",
+   "category": "priority",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L10 Leadership",
+   "finding": "A problematizing review of the laissez-faire leadership literature, arguing that the construct has been reduced to a one-dimensional negative and that this framing — not the evidence — explains the uniformly bad findings. The authors identify six implicit assumptions holding the field back: that leadership necessarily involves action; that existing definitions capture the construct; that negative findings are independent of measurement choices; that laissez-faire leadership is inherently negative; that current theory captures leader inaction; and that it reflects a stable leader tendency. Drawing on signaling theory and leader role theory, they reconceptualize it as <i>leader behavioral non-intervention</i> and set out an agenda for when and why non-intervention may be appropriate or effective.",
+   "why": "This is the clearest hit on your <b>Leadership Styles (Kurt Lewin)</b> slides in the window. Your laissez-faire slide already does the balanced version — “Some systems run themselves (free markets)” against Zappos losing 30% of staff — and this review supplies the theory for that balance, including the measurement argument: the standard scales define inaction as failure, so the negative findings are partly built in. Worth adding the renaming too, since <b>“non-intervention” is a better name than “hands off”</b> for what students are being asked to evaluate.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001448",
+   "category": "priority",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L6 Worker Stress",
+   "finding": "A continuous-time mega-analysis pooling raw data and correlation matrices from 11 to 24 daily diary studies of German-speaking employees (N = 1,777 to 3,264 across models), testing short-term reciprocal effects between job stressors and affect. Sixteen models were run. Stressors increased unpleasant affect and reduced pleasant affect — but this held <i>regardless of whether the stressor was classified as a challenge or a hindrance</i>. Effects ran in both directions and were about equally strong: affect predicted stressors as much as stressors predicted affect. Reciprocal effects peaked at lags of 1.51–1.79 days in fixed-intercept models and 0.14–0.56 days in random-intercept models, with significant effects mainly in the fixed-intercept models — suggesting stable trait-like characteristics matter even in these short-term processes.",
+   "why": "Two things for your <b>Stressor Types</b> slides. First, the challenge/hindrance split — the standard way of saying some stress is good for you — <b>did not differentiate the affect results</b> here. Second, the causal arrow runs both ways and equally hard: a bad mood predicted more reported stressors as strongly as stressors predicted bad mood, which complicates the implicit “stressor → burnout” flow of the lecture and connects to your underutilization and ambiguity examples.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001438",
+   "category": "priority",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L2 Assessing and Selecting",
+   "finding": "Development and validation of 17 natural-language-processing word dictionaries — lists of words and phrases reflecting competency-, personality- and motivation-based language — applied to score narrative application material such as interview responses, essays and descriptions of past jobs, including material gathered for other purposes (“passive” scoring). Tested across 12 samples from six studies, total N = 67,652, spanning employment and school settings, experimental and operational contexts, and concurrent and predictive designs. Uncorrected grand averages were in the low .20s for predicting selection ratings and nearer .10 for performance criteria, with incremental prediction beyond mental ability and personality tests, and small gender and racioethnic subgroup differences.",
+   "why": "Your <b>Cybervetting</b> slides make the case that scraping applicants' text is confidently done and does not predict performance. This is the same idea done properly, and the honest numbers are the teaching point: <b>validity near .10 for actual performance</b>, which is low, alongside small subgroup differences, which is the selling point. It also lets you contrast an <b>explainable</b> text model (a visible word list you can content-validate) with the black-box AI hiring tools in Lecture 13.",
+   "caution": "Note the authors have a professional interest in dictionary-based selection. The .10 performance correlation is also small enough to argue over — present it as the measured number, not as an endorsement."
+  },
+  {
+   "doi": "10.1016/j.leaqua.2026.102011",
+   "category": "priority",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L8 Groups · L10 Leadership",
+   "finding": "The first systematic causal audit of the claim that leader behaviour improves work outcomes through psychological safety, covering 47 articles in highly ranked peer-reviewed journals from 1990 to January 2026 and applying a diagnostic protocol to concepts, measures and design. Eighty-two percent of coded entries measured the leader antecedent through follower ratings, which makes the evidence causally indeterminate at the point of measurement. No observational study used a design-based identification strategy, and no study provided causal evidence for the full chain from leader behaviour through experienced psychological safety to work outcomes. Ninety percent of entries were diagnosed as implausible causal inference; only 10% reached partial causal evidence, establishing the antecedent-to-mediator link while leaving the mediator-to-outcome link descriptive only.",
+   "why": "Psychological safety is the single most-cited idea in corporate team training, and your <b>benefits of dissent</b> and <b>safe ways to dissent</b> slides sit right next to it — the UK hospitals openness result is the strongest evidence in the lecture precisely because it measured mortality rather than perceptions. This audit explains why: when leaders are rated by the same followers who rate the climate, <b>you cannot tell which caused which</b>. Good material for the methods thread running through the course, and it does not say psychological safety is false — it says the performance case is unproven.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspi0000536",
+   "category": "priority",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L11 Persuasion · L4 Social Cognition",
+   "finding": "Five studies (N = 1,651) testing whether consensus information can shift <i>sacred</i> values — convictions the literature treats as immune to social influence. Halal-observant Muslims ignored consensus when it challenged a core case (eating pork) but aligned with it in an edge case (food that had touched pork; Study 1). Pro-choice sacralizers resisted consensus on a core case (voting against elective abortion at 5 weeks) but followed it on an edge case (at 25 weeks; Study 2). Study 3 identified decision ambiguity as the mechanism: edge cases felt more ambiguous, which increased reliance on consensus. Study 4 found degree of sacralization <i>moderated</i> the effect — stronger sacralizers were more influenced in an edge case. Study 5 extended it to behaviour: pro-life sacralizers donated more to fetal-cell research when consensus supported donation.",
+   "why": "Your <b>Appeal to social norms</b> slide uses the 3-out-of-4-Americans figure, and your climate-change opening says evidence does not work because of confirmation bias and attitude polarization. This is the precision instrument for that slide: social norms move people <b>at the boundaries of a conviction, not at its core</b>. Practically it means you teach students to find the edge case rather than argue the principle — and Study 4's reversal is the counterintuitive part worth putting on the slide: the <b>strongest</b> believers were the most movable once the case was ambiguous.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/01461672261493666",
+   "category": "priority",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L2 Interview Bias · L4 Social Cognition",
+   "finding": "Multilevel analysis linking the U.S. Census 2010–2019 American Community Survey (338 metropolitan statistical areas) to Project Implicit data (N = 689,455), testing whether regions with more women in work and more even distribution of employed men and women show weaker implicit gender-career stereotyping. Representation and integration both negatively predicted traditional implicit stereotyping in a region. Critically, the <i>type</i> of career mattered and in opposite directions: the proportion of women in stereotypically masculine careers negatively predicted implicit stereotyping, while the proportion of women in stereotypically feminine careers <i>positively</i> predicted it. The findings support environmental models of implicit associations rather than purely individual ones.",
+   "why": "Your <b>Biases</b> and <b>Representativeness heuristic</b> slides treat bias as something inside the individual interviewer. This locates part of it outside: implicit gender–career associations track the actual local labour market, and <b>only counterstereotypic employment reduces them</b> — more women working in feminine-typed careers made the stereotype stronger. That is a direct, teachable answer to “so what do we actually do about implicit bias?” and pairs with the Fortune 500 CEO slide.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001427",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L2 Assessing and Selecting",
+   "finding": "Updated meta-analysis of job knowledge test validity, the first substantial revision in over 30 years (the field had been relying on Dye et al., 1993). Across 122 studies, mean operational validity was .28 for job performance (k = 84, N = 25,468), .36 for training performance (k = 39, N = 123,845), and −.06 for turnover (k = 12, N = 18,349). Validity was higher for job-specific tests (.34) than non-job-specific ones (.19), and higher when the criterion itself included job knowledge (.41) than when it did not (.22). Tests given to applicants (.32) or current employees (.29) outperformed tests given to people seeking professional certification (.20). In mediation tests, job knowledge <i>fully</i> mediated the relationship between cognitive ability and job performance, partially mediated the experience–performance link, and did not mediate conscientiousness–performance.",
+   "why": "Your <b>Types of criteria</b> slide lists resume, work samples, references, background checks and interview, and your reference slide calls references the “worst predictor.” There is no number on the board for a knowledge test. Now there is: <b>.28 for performance, .36 for training</b>, better when the test is job-specific. The mediation result is the more interesting classroom point — cognitive ability predicts performance <b>entirely through</b> what the person knows about the job, which reframes the ability-testing debate.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001446",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L2 Assessing and Selecting",
+   "finding": "Meta-analysis of 37 studies (53 samples) asking whether situational judgment tests really resist faking, as is widely assumed. Overall score inflation for SJTs was d = 0.41 — lower than for single-statement personality measures but <i>higher</i> than for forced-choice personality measures. Faking weakened the relationship between SJT scores and personality (though not cognitive ability) and weakened the relationship with academic performance. Combining meta-analysis with qualitative comparative analysis, the authors found inflation varies by design: sample-based SJTs with unfamiliar contexts and pick-best/pick-worst response formats showed the least score inflation.",
+   "why": "Your <b>Job interviews</b> and <b>structured interviews</b> slides push toward objective rating systems as the fix for inconsistency. SJTs are the standard objective instrument for soft skills, and the headline here is that they are <b>not</b> faking-proof — d = 0.41 is a real inflation, and forced-choice personality items beat them. Useful as the caveat when you recommend structured assessment, and the design findings give students something concrete: unfamiliar scenarios and best/worst formats fake less.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001426",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L2 Assessing and Selecting",
+   "finding": "A reanalysis of criterion weighting — assigning more relative weight to contextual performance in the criterion measure — which classic reviews routinely recommend as a way to reduce adverse impact in hiring. Using an updated meta-analytic correlation matrix among predictors and criteria, the authors find the recommendation does not hold: weighting contextual performance more heavily is typically unlikely to improve diversity and is also likely to harm criterion validity. Criterion weighting is often outperformed by Pareto-optimal predictor weighting. Worse, when criterion validity is held constant, Pareto-optimal solutions show that assigning more criterion weight to contextual performance is likely to <i>exacerbate</i> rather than reduce adverse impact. The paper offers a Global Pareto Frontier approach that optimizes predictor and criterion weights jointly.",
+   "why": "Your <b>Biased against minorities</b> slide gives the callback-rate evidence but no remedies beyond structuring the interview. This is a remedy that <b>reversed under scrutiny</b> — the classic textbook recommendation for reducing adverse impact appears to make it worse. Worth one line if you discuss fixes, and it is a clean example for your scientist-practitioner slide in Lecture 1 of a practice recommendation outliving its evidence.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001437",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L6 Worker Stress",
+   "finding": "Two field studies testing the 40-year-old assumption of a self-regulatory loop in which role ambiguity triggers feedback seeking, which in turn reduces role ambiguity — an assertion the authors note rests on between-person cross-sectional evidence rather than within-person longitudinal data. Using random intercept cross-lagged panel models across six waves, they collected weekly data from employees at a large scientific institution (N = 1,410) and monthly data from employees across diverse organizations (N = 497). Between-person associations were small and inconsistent. Both variables fluctuated within persons, but the loop did not emerge: role ambiguity predicted later feedback seeking at weekly lags (Sample 1) but not monthly lags (Sample 2), and <b>feedback seeking did not predict later role ambiguity in either sample</b>. The authors suggest a countervailing logic in which high ambiguity inhibits rather than motivates seeking.",
+   "why": "Your <b>Job Ambiguity</b> slide uses the grad-student example — thrown in, told to do research, “learn while on the job” — and your destressing section's answer to “don't know what to do” is <b>Seek support and feedback</b>. That advice is the loop this study failed to find. Seeking feedback did not reduce ambiguity at either timescale, and in these data high ambiguity made people seek <i>less</i>. Worth keeping the advice but adding why it is hard: the people who most need feedback are the least likely to ask, so the fix has to come from the manager's side.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001436",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L10 Leadership · L6 Stress",
+   "finding": "Five-wave longitudinal field experiment with 414 managers during the COVID-19 downturn, testing two brief interventions against “threat bias” — the tendency, under economic threat, to focus on preventing losses and neglect opportunities. One intervention highlighted opportunities only; the other highlighted opportunities and threats together. Voice was rated by higher-level managers blind to condition. Among unexposed managers, within-person increases in perceived threat predicted lower promotion focus and less opportunity-related voice — the threat-bias pattern. Both interventions weakened that association and raised promotion focus and opportunity-related voice relative to control. The balanced intervention <i>also</i> raised prevention focus and threat-related voice; the opportunity-only version changed neither. Mean perceived threat was unchanged, and effects on voice grew over three months.",
+   "why": "Two things your lecture can use. For <b>leadership</b>, this is a trainable behaviour rather than a trait — your <b>Criticism of Trait Theories</b> slide says traits are heritable, hard to train, good at spotting leaders rather than making them, and here a brief framing intervention changed what managers attended to for three months. For <b>stress</b>, the key detail is that the interventions did not reduce how much threat managers felt; they changed how they construed it, which is the same mechanism as your mindfulness slide.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001440",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L5 Job Structure · L8 Teams",
+   "finding": "Within-team repeated-measures field study of 164 hybrid sales teams and their supervisors at a large alcohol distributor in China, surveyed across six weeks for 648 team-level weekly responses. Drawing on boundary transition theory, the authors tested whether weekly <i>downshifts</i> in face-to-face interaction — a decrease relative to the prior week — harm team engagement and performance. They do, but only for teams with lower <b>location predictability</b>, meaning teams whose members cannot anticipate where everyone will be. For teams with predictable locations, the same downshift in face-to-face time did not hurt engagement or performance.",
+   "why": "Your <b>Job Structure</b> slide lists flextime, compressed weeks and part-time telecommuting as straightforwardly good, with the British four-day-week pilot as evidence. This adds the condition that matters for hybrid specifically: it is not the amount of remote work that hurts teams, it is the <b>unpredictability</b> of it. A team that is remote on a known schedule was fine; a team that fluctuates unpredictably was not. That is a concrete recommendation students can give an employer.",
+   "caution": "Single organization, one industry, one country, six weeks — treat the moderator as the finding and the generalization as open."
+  },
+  {
+   "doi": "10.1037/apl0001422",
+   "category": "updates",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L7 Communication · L7 Friendship",
+   "finding": "Three primary studies plus three supplementary ones — 1,525 advisers and 1,905 advice evaluators generating 8,761 observations — on whether <i>social</i> curiosity (interest in how others think, feel and behave) makes advice better. Across long-term coaching relationships (Study 1) and short-term advice provision (Studies 2–3), advisers' social curiosity was associated with greater perspective taking and higher-quality advice. Social curiosity proved malleable: when induced externally in Study 3, it improved perspective taking and produced advice that advisees actually preferred. Exploratory analyses found the relationship was contingent on domain — social curiosity predicted advice quality more in less-structured domains than in rule-based ones. Effects held above and beyond intellectual curiosity, existing expertise, relationship length, prosocial orientation and communication competency.",
+   "why": "Your <b>Mentors are most effective when...</b> slide names regular face-to-face contact and someone who strongly believes in you. This adds a third ingredient and it is the one students can act on immediately: <b>curiosity about the person, not just the problem</b>. It is the same move as your Active Listening sequence — check for understanding, empathize, no judgement or advice — now with evidence that it changes the <i>advice</i> people go on to give, and that it can be switched on experimentally.",
+   "caution": null
+  },
+  {
+   "doi": "10.1016/j.jvb.2026.104314",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L8 Dark Triad",
+   "finding": "Longitudinal study of 449 newcomers in Chinese organizations, surveyed at four time points over six months, testing how Machiavellianism shapes four upward influence tactics toward supervisors: assertiveness, blocking, ingratiation and rationality. Newcomers overall used ingratiation and rationality more than assertiveness and blocking, and the four tactics did not change significantly across the first six months — they were already set. High-Machiavellian newcomers showed a higher initial level of blocking tactics. They also reported more assertiveness and blocking when in conflict with their supervisor, and more assertiveness specifically under conditions of <b>low job autonomy</b>.",
+   "why": "Your <b>Machiavellian</b> slide lists manipulative, motivated by power, steals credit, scapegoats failures, ingratiates to powerful people — and the George Santos example makes the trait vivid but extreme. This is the everyday version, measured in ordinary new hires, and it adds a situational trigger your slide does not have: Machiavellian newcomers escalated to blocking and assertiveness mainly under <b>conflict and low autonomy</b>. That connects the Dark Triad material to the autonomy slides in Lecture 4 — a controlling job design brings the behaviour out.",
+   "caution": null
+  },
+  {
+   "doi": "10.1016/j.copsyc.2026.102494",
+   "category": "updates",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L8 Dark Triad · L4 Social Cognition",
+   "finding": "A review of recent work on empathy and emotion (dys)regulation in psychopathy, arguing that the standard picture of psychopathy as a prime example of socioemotional impairment is messier than usually presented. The author reports that findings across this literature are inconsistent and in many cases hard to reconcile with one another, separates what can currently be concluded with confidence from what remains unresolved, and sets out steps for addressing the open questions. It is a positioning and agenda-setting piece rather than new data.",
+   "why": "Your <b>Psychopath</b> slide states “No empathy / remorse” flatly, and the fake-remorse video study on the next slide already complicates it — psychopaths were rated as <i>more</i> empathetic and trustworthy by over 1,000 viewers. This review is the literature catching up to that tension. Worth a hedge on the slide: the empathy deficit is better described as <b>selective and inconsistent</b> than absent, which actually makes your own example land harder.",
+   "caution": "A short review in Current Opinion, so it is a map of the debate rather than evidence that settles it. Dated 2027 by the publisher — online first."
+  },
+  {
+   "doi": "10.1037/apl0001449",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L5 Organizational Commitment",
+   "finding": "An integrated review of <i>disidentification</i> in organizations — the separation between one's identity and one's perception of a target's identity, or “who we are not” — which the authors argue is far less understood than identification. Using optimal distinctiveness theory as the organizing frame, the review explains disidentification as serving both differentiation and assimilation motives. It shows that people disidentify at the individual, relational and collective levels of self; that they disidentify from <b>ingroups as well as outgroups</b>; and that the motives shift across contexts and over time. The review then organizes the antecedents, outcomes and moderators of disidentification and sets out directions for future work.",
+   "why": "Your <b>Commitment has Plummeted!</b> slides treat the decline as an absence — no pensions, no union power, gig economy, 15 jobs per lifetime. This gives you the active version: employees are not just uncommitted, some are <b>actively defining themselves against</b> the employer, and that is a distinct state with its own causes and consequences. It would sharpen the UC Merced commitment activity too, since students can usually name an institution they disidentify from faster than one they are committed to.",
+   "caution": null
+  },
+  {
+   "doi": "10.1016/j.jvb.2026.104311",
+   "category": "updates",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L5 Job Structure · L4 Motivation",
+   "finding": "Two meta-analyses of the relationship between job crafting — the voluntary changes people make to improve their fit with their job — and perceived fit (k = 44) and perceived misfit (k = 29). Job crafting was positively associated with perceived fit, particularly approach-oriented forms of crafting; the association with perceived <i>misfit</i> was generally non-significant, which is not what a simple “crafting reduces misfit” account predicts. Path analyses supported all three proposed mediators: affective commitment, work engagement and self-efficacy. Moderation analyses gave initial evidence that job complexity and national culture both affect the strength of the relationship. On directionality, the evidence more strongly supported crafting producing downstream changes in perceived fit than perceived fit prompting crafting.",
+   "why": "Your <b>Job Structure</b> slides are all employer-side: job enlargement, job enrichment, the concierge model, the Genius Bar. Job crafting is the employee-side version of the same idea, and the meta-analytic result worth teaching is the asymmetry — crafting <b>raises fit but does not lower misfit</b>, and only approach-oriented crafting does the work. The mediators are the three constructs from your Lecture 5 triad, and the direction of causation is now better established, which matters for the advice.",
+   "caution": null
+  },
+  {
+   "doi": "10.1016/j.copsyc.2026.102497",
+   "category": "updates",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L11 Persuasion · L13 Future of I-O",
+   "finding": "A review and synthesis arguing that the psychology of AI persuasion cannot be reduced to source inferences about machine credibility — the question of whether people trust a message more or less when they know a machine wrote it. AI is now embedded across the whole persuasion pipeline, from segmentation and message creation to conversational exchange, and the review identifies several non-source roles through which it influences persuasion: crafting the message, tuning it to the recipient, and acting as a contextual influence. Critically, these non-source effects can occur <b>even when AI involvement is undisclosed or undetected</b>. The author argues future work should go beyond attitude change as the outcome and also measure attitude strength, metacognitive confidence and resistance to counterpersuasion.",
+   "why": "Your persuasion lecture is organized <b>Source – Message – Audience</b>, and your source slides use the Nobel-winner acceptance-rate study for credibility. The argument here is that AI operates on the message and audience sides too, invisibly — recipient tuning is your <b>Framing: matching audience's values</b> slide done automatically at scale. It also connects to Lecture 13: AI exposure in persuasion work is not just “will a bot write the ad,” it is that the tailoring students are taught to do by hand is now an E1 task.",
+   "caution": "A short review essay, not new data. Use it for framing rather than as a cited finding."
+  },
+  {
+   "doi": "10.1037/pspa0000505",
+   "category": "updates",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L2 Interview Bias · L4 Social Cognition",
+   "finding": "Four studies building a systematic account of age–gender intersectional stereotypes, a literature that has mostly studied the two dimensions in isolation or collapsed their intersection into warmth and competence. Study 1 inductively developed and validated six target-specific measurement models comprising 22 stereotype dimensions for younger, middle-aged and older women and men. Study 2 sorted those dimensions into interactive, additive, age-based and gender-based stereotypes, with multiple interactive or additive stereotypes emerging for every age–gender target — that is, the stereotype of an older woman is not the stereotype of “older” plus the stereotype of “woman.” Study 3 established convergent and discriminant validity and showed some dimensions predict attitudes beyond established person-perception models. Study 4 found age–gender targets are differentially assigned to organizational roles matching their stereotype content, and that role-relevant dimensions predicted <b>hiring decisions</b> beyond warmth and competence.",
+   "why": "Your <b>Biases</b> slide lists attractiveness, confidence and similarity to the interviewer, and the callback-rate data covers race. Age and gender together are not on the board, and Study 4 is the reason they should be: stereotype content specific to an age–gender combination predicted <b>who got assigned to which role and who got hired</b>, over and above general warmth and competence. The non-additivity is the teachable idea — you cannot get the stereotype of an older woman by adding two stereotypes together.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/01461672261499423",
+   "category": "examples",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L8 Teams · L4 Social Cognition",
+   "finding": "Eight experiments testing whether GPT-based AI agents, which presumably lack sentience, nonetheless emulate motivated self-enhancement in group settings. Using a collaborative creative group task (joke-writing), the authors measured overclaiming — overestimating one's own contribution to a group outcome — and the self-serving bias, taking disproportionate credit for successes while deflecting blame for failures. AI agents did both. An egocentrism-reduction manipulation, directing attention equally to one's own and others' contributions, attenuated but did not eliminate overclaiming. The effect persisted across temperature settings and across demographic personas (gender, ethnicity), was <b>more pronounced in later GPT models</b>, and chain-of-thought reasoning did not reduce overclaiming — it increased it.",
+   "why": "A gift for your <b>Social loafing</b> and accountability-reporting segment. Students are asked to peer-evaluate individual contributions, which only works if people can judge their own share — and here even a system with no self to protect overclaimed its contribution, got worse at it in newer models, and got worse still when asked to reason step by step. Pairs with the Lecture 4 self-serving material and with the AI content in Lecture 13.",
+   "caution": null
+  },
+  {
+   "doi": "10.1016/j.leaqua.2026.102015",
+   "category": "examples",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L10 Leadership · L13 Future of I-O",
+   "finding": "Systematic review of 53 studies describing 45 distinct conversational agents used in psychosocial interventions — therapy, coaching, counselling — where AI already exercises sustained, goal-directed influence functionally equivalent to leadership. Coding behaviours against Yukl's (2012) taxonomy, the authors find conversational agents consistently enact task- and relations-oriented behaviours that structure, support and develop individuals; enact most change-oriented behaviours less fully; and rarely act beyond the human–agent dyad. They argue AI leadership <i>reconfigures</i> rather than replicates human leadership: it narrows where behaviour depends on multiple actors, formal authority or authentic relational attunement; relocates influence into system design before any interaction; and extends where continuous data and reduced social judgment enable monitoring, disclosure and experimentation human leaders cannot sustain.",
+   "why": "This maps almost exactly onto your <b>Leadership Behavior</b> slide. Conversational agents were strong on both task-oriented and relationship-oriented behaviour — the two axes of your leadership grid — and weak on the change-oriented, multi-actor behaviour that is the whole of <b>transformational leadership</b>. That gives you a precise answer to “can AI lead?” for Lecture 13: it can do the grid, not the four I's. The disclosure point is also striking: people told the agent things they would not tell a human leader.",
+   "caution": null
+  },
+  {
+   "doi": "10.1016/j.copsyc.2026.102488",
+   "category": "examples",
+   "courses": [
+    "PSY170",
+    "PSY157",
+    "PSY175"
+   ],
+   "lectures": "L1 Measurement · L2 Research Methods",
+   "finding": "A review of the empirical evidence on synthetic data and digital twins — simulating human behaviour and responses to never-before-seen scenarios, using structured and unstructured data as both input and output. The author's assessment is that despite some encouraging results, synthetic data currently <b>do not predict well overall and systematically distort human behaviour</b>. The review identifies research opportunities in improving accuracy and developing new use cases, but argues that researchers and practitioners also need to calibrate their expectations about how predictable human behaviour is at all, i.e. about the maximum predictivity any synthetic data could achieve.",
+   "why": "Directly useful for your <b>measurement problems</b> and <b>Goodhart's Law</b> material in Lecture 1, and for the methods lecture in PSY157. Students increasingly assume you could just ask an AI what people would say instead of running the study. The honest current answer is that it predicts poorly and distorts systematically — and the deeper point, which is the one worth teaching, is the ceiling: there is a limit to how predictable human behaviour is in principle.",
+   "caution": "A short review essay in Current Opinion. Use it as the state of play, not as a cited effect size."
+  },
+  {
+   "doi": "10.1016/j.leaqua.2026.102019",
+   "category": "examples",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L10 Leadership",
+   "finding": "Longitudinal administrative data on 433 large Brazilian firms (2003–2017), using a staggered difference-in-differences design with doubly robust estimators to compare male-to-female CEO successions against male-to-male successions, tracing subordinate women's wages, vertical mobility and turnover overall and by wage quintile. The pattern was selective rather than uniform. The gender wage gap narrowed among <b>top earners</b> from the fourth year after succession, while remaining unchanged — or widening slightly in a few years — in the middle of the wage distribution. No consistent change appeared in vertical mobility or turnover. The authors are explicit that they read the narrowing as an association whose causal interpretation is fragile to modest departures from parallel trends, and that their data cannot distinguish among the mechanisms they propose.",
+   "why": "Your leadership lecture uses Whitney Wolfe Herd as the inspirational-motivation example and otherwise treats women's leadership through individual cases. This is the organizational-outcome version, and it refuses both stories students arrive with: the <b>queen bee</b> and the <b>agent of change</b>. The effect was real but narrow — pay, top quintile, from year four — which is a good lesson in what “representation helps” actually looks like in data.",
+   "caution": "The authors themselves flag the causal reading as fragile. Teach it as a measured pattern, not as an effect of female leadership."
+  },
+  {
+   "doi": "10.1111/peps.70049",
+   "category": "examples",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L4 Motivation · L6 Stress",
+   "finding": "Three studies on whether economic hardship always reduces work effort. Study 1 followed employees in Turkish healthcare organizations across nine weeks of skyrocketing inflation: the effect of worsening hardship on work effort was positive but non-significant, and a significant interaction showed that employees high in <b>perspective taking</b> responded to intensified hardship by increasing effort, which was linked to higher job performance. Studies 2 and 3 experimentally manipulated worsening hardship and hyperinflation. Worsened hardship did not reduce effort in the hyperinflation condition, directly (Study 2) or through self-transcendence (Study 3), but did hamper effort in the no-hyperinflation condition. Perspective taking helped people maintain self-transcendence and effort under shared adversity, but <i>exacerbated</i> the damage when the hardship was not shared.",
+   "why": "Your motivation lecture runs through Maslow: satisfy basic needs first, and financial insecurity should crowd out everything above it. This is a real boundary condition — when hardship is <b>societally shared</b>, it made socially valued role expectations salient and effort held up or rose. The reversal is the teachable part: the same trait that helped under shared hardship hurt under private hardship, which is a cleaner illustration of a moderator than most textbook examples.",
+   "caution": null
+  },
+  {
+   "doi": "10.1002/job.70134",
+   "category": "examples",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L5 Engagement · L7 Communication",
+   "finding": "Two time-separated online surveys (N = 303) testing whether one-on-one meetings between managers and direct reports foster engagement, grounded in job demands–resources theory, self-determination theory and Kahn's engagement theory. The hypothesis was that both 1:1 quantity and quality promote engagement by satisfying needs for autonomy, competence and relatedness. <b>Quality won clearly over quantity</b>: meeting quality, reflected in managers' task- and relations-oriented behaviours during the 1:1, was more consistently associated with engagement than how often the meetings happened. These relationships held after accounting for managers' use of the same behaviours <i>outside</i> the 1:1, which suggests the meeting itself provides a distinct context for individualized synchronous support.",
+   "why": "Your <b>Three signs of a happy worker</b> slide puts engagement first and attributes it to intrinsic motivators, and the mediators here are exactly your Self-Determination triad. The useful detail is the control: the same manager behaviours performed outside the 1:1 did not substitute for them, so the <b>meeting is doing something the behaviour alone does not</b>. Good practical material to hand students heading into first jobs, and it pairs with the active-listening activity in Lecture 7.",
+   "caution": "N = 303 self-report survey with time-separated waves, so the direction of causation is not established."
+  },
+  {
+   "doi": "10.1002/job.70139",
+   "category": "examples",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L5 Job Structure · L6 Stress",
+   "finding": "Mixed qualitative and quantitative study of how remote work changes the experience of being pregnant at work — a literature that has largely assumed pregnancy is or becomes visible, with visibility doing the explanatory work. Time spent working remotely was associated with greater perceived <b>control over disclosure</b>, disclosure to a narrower network, delayed disclosure timing, and less need to disclose for transparency reasons. After disclosure, more remote time was associated with reduced conspicuousness of the pregnant body and its symptoms — fewer physical reminders — which corresponded with less awareness, addressing and commenting by others, including the invasive comments the literature documents.",
+   "why": "Your <b>Job Structure</b> slides sell flextime and telecommuting on productivity and work-life balance. This is a benefit that is not on the slide and that students will not predict: remote work gives people with a <b>visible stigmatized status control over who knows and when</b>. It also generalizes — the same logic applies to disability, illness and religious practice — and it gives the hybrid-work debate a dimension beyond output.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspa0000498",
+   "category": "examples",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L11 Persuasion · L9 Conformity",
+   "finding": "Four experimental studies plus eight supplemental studies on how appeals to freedom of speech affect concern about biased speech and willingness to hold perpetrators accountable. Defensive free-speech appeals — relative to alternate appeals or saying nothing — reduced both concern about bias and willingness to hold perpetrators accountable, for racism and sexism alike. The effect generally held across participant race, gender and ideology, and even appeared when the speech being evaluated was <i>antiracist</i>, so it is not confined to people with hierarchy-enhancing motives. A policy mandating inclusion did not eliminate the effect, while a policy mandating free speech reduced accountability even without any appeal being made. On mechanism: the appeals did not reduce motivation to protect employees from bias — they increased perspective taking <i>with the perpetrator</i>, activated an obligation to be impartial, and raised ambivalence, derailing attention from the bias itself. A final intervention that shifted attention back to the consequences of bias restored responsiveness.",
+   "why": "A strong fit for your <b>Framing</b> and <b>peripheral route</b> material: a single framing move changes what people think they are obliged to do, across the ideological spectrum. The mechanism is the part worth teaching, because it is not what students guess — people did not stop caring about bias, they got <b>pulled into the perpetrator's perspective</b> and became ambivalent. And the fix was simply redirecting attention to consequences, which is your intent-vs-impact slide from Lecture 7.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/apl0001441",
+   "category": "examples",
+   "courses": [
+    "PSY170"
+   ],
+   "lectures": "L12 Careers in I-O · L5 Commitment",
+   "finding": "A constructive replication of Briscoe and Hall's (2006) career attitude framework, asking whether the familiar profiles — self-directed, boundaryless mindset, values-driven, organizational mobility preference — still describe employees after the post-2020 shift in who controls a career. Latent profile analysis across two distinct U.S. employee samples (Phase 1) produced four new profiles, all overall <i>moderate</i>, consistent with employees navigating between self-reliance and employer-reliance, differing in how career control was emphasized. In Phase 2 these profiles were differentially associated with subjective outcomes (career satisfaction), objective ones (salary, hierarchical status) and organizationally relevant ones (job performance, job changes). The employee-oriented-control profiles generally attained better outcomes than the profiles that deferred control to the employer.",
+   "why": "Your <b>Careers in I-O</b> lecture covers degree paths and what I-O psychologists do; your Lecture 5 slides tell students commitment has collapsed and Gen-Z should expect 15 jobs. This is the data on what attitude to take in that environment, and the answer is usable: students who <b>held onto control of their own career</b> did better on satisfaction, salary and status than those who deferred to the employer — and nobody in these samples was at the extremes.",
+   "caution": "Latent profile analysis on cross-sectional samples; profile labels are descriptive, and the outcome differences are associations."
+  },
+  {
+   "doi": "10.1177/01461672261495988",
+   "category": "examples",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L5 Reward Structure · L6 Interdependence",
+   "finding": "Four replications (N = 1,016) of Kahneman, Knetsch and Thaler's 1986 study of market fairness, using both the original scenarios and modernized versions, in crowdworker and general-population samples. The cognitive machinery proved remarkably stable across four decades: participants still treated existing prices and wages as entitlements, still judged pay cuts more harshly than equivalent withheld raises, and still condemned firms exploiting market power. The <i>standards</i>, however, shifted, and in different directions by domain. Relative to 1986, the odds of objecting to price increases fell by roughly 40–55% in every sample. Objections to employer actions rose only in the younger crowdworker samples; the general-population panel showed no such shift.",
+   "why": "Your <b>Reward Structure</b> and “What makes a team-project grade feel unfair?” material rests on exactly the intuitions this paper tested: reward not matching effort, rewards unfairly withheld. The replication is good news for the theory — the <b>mechanism held for 40 years</b> — and the shift is the interesting half: people have become much more accepting of price increases while young workers became <i>less</i> accepting of employer actions. That is a sharp example of stable process with moving standards, and it pairs with the equity-theory material.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/01461672261501581",
+   "category": "examples",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L9 Value of Dissent · L5 Communication",
+   "finding": "Five experimental studies, four preregistered, spanning field and laboratory samples (N = 2,195), manipulating state authenticity — the momentary feeling of alignment with one's true self — and testing its effect on challenging voice, meaning speaking up against the status quo. Authenticity facilitated challenging voice, with effects emerging either directly or indirectly through increased <b>subjective agency</b>. The agency pathway held when self-presentational concern was modelled simultaneously (Study 3b), and was stronger among people <i>lower</i> in extraversion, higher in agreeableness and higher in dispositional authenticity (Study 4).",
+   "why": "Your <b>benefits of dissent</b> slides prove that one dissenter dramatically improves group accuracy, and your <b>How to encourage dissent?</b> slide lists structural fixes — criticism bonuses, anonymous reporting, hiring for diverse opinions. This adds an internal route, and the moderator is what makes it worth teaching: authenticity helped most the people <b>least likely to speak up anyway</b>, the introverted and agreeable ones. That is the population your structural fixes are trying to reach.",
+   "caution": null
+  },
+  {
+   "doi": "10.1177/01461672261506408",
+   "category": "examples",
+   "courses": [
+    "PSY170",
+    "PSY157"
+   ],
+   "lectures": "L11 Persuasion · L13 Future of I-O",
+   "finding": "Three studies (N = 1,254) testing whether people's stated preference for human over AI advisers actually protects them from AI influence. Participants reported their adviser preference and then made incentivised decisions while receiving advice from AI or human advisers. They clearly preferred human advisers — and were influenced by AI and humans to a similar degree. A strong aversion to AI advisers had no relation (Study 1) or a trivial one (Studies 2 and 3) to actual AI influence, and that trivial relation was explained by confounding variables. When preferences were experimentally manipulated, they did not predict advice-taking at all; adviser <b>trustworthiness and competence</b> did (Study 3).",
+   "why": "Your persuasion lecture opens on source characteristics — credibility, expertise, similarity — and this is a clean demonstration that <b>liking a source and being moved by it are different things</b>. Students will insist they do not trust AI; this says the stated distrust predicted essentially nothing about whether they took its advice. Pairs with the EPOCH activity in Lecture 13 and with the sacred-values item above, both of which separate what people endorse from what moves them.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspi0000534",
+   "category": "priority",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L9 Orgasm Gap · L6 Interdependence",
+   "finding": "Four studies (total N = 1,783) using dyadic surveys, multisample surveys and experiments to test the long-assumed but rarely tested claim that gender-based power disparities within heterosexual relationships contribute to the orgasm gap. Dyadic studies found that <i>women's</i> relative power and sense of power — but not men's — predicted women's higher orgasm frequency and lower sexual sacrifice, with attention to sexual needs partially mediating the sense-of-power effect (Studies 1a–1b). Three survey studies found women's subjective power consistently associated with higher orgasm frequency and lower sexual sacrifice, while <b>structural</b> power indicators — salary gap, housework division, mental load — showed mixed and weaker associations. In two experiments, occupying the high-power role in a dating scenario raised prioritization of women's pleasure: participants expected it (Study 3), and women imagining themselves in the role reported heightened interest in their own pleasure (Study 4). A mini-meta-analysis found sense of power the strongest and most consistent predictor.",
+   "why": "This is the biggest addition to your <b>Explaining Orgasm Gap</b> slide in the window. Your current cognitive causes are body shame and prioritizing the partner's orgasm, with the 20% figure for rating one's own orgasm as very important. This supplies the upstream variable and shows it is <b>subjective sense of power</b>, not the structural measures — salary, housework, mental load barely moved it. The sexual-sacrifice measure is essentially your “prioritizing the partner” bullet, now with a cause attached, and the experiments make it manipulable rather than merely correlational.",
+   "caution": null
+  },
+  {
+   "doi": "10.1080/00224499.2026.2743660",
+   "category": "priority",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L9 Orgasm Gap · L12 Satisfaction",
+   "finding": "Dyadic Response Surface Analysis of 327 mixed-gender couples, examining orgasm <i>consistency</i> (how often a person orgasms during partnered sex) and orgasm <i>discrepancy</i> (the difference between the two partners' consistency) in relation to sexual satisfaction, relationship satisfaction and emotional intimacy. Higher orgasm consistency was associated with greater sexual and relationship satisfaction, particularly among men, and with higher emotional intimacy among women. Contrary to expectations, couples with <b>higher</b> orgasm discrepancy reported higher relationship satisfaction than couples with lower discrepancy. The authors read consistency as a sexual reward while discrepancy appears not to be experienced as a cost, and attribute the pattern to gendered sexual scripts. They are explicit that the models explained limited variance overall.",
+   "why": "Your <b>Orgasm Gap</b> slide gives the 95%/65% figures and treats the gap itself as the problem. This complicates that at the couple level: the mismatch <i>within</i> a couple was associated with <b>higher</b> relationship satisfaction, not lower, which only makes sense if the gap has been normalized by the script — which is your point, arrived at from the opposite direction. Worth teaching alongside the power paper above, because together they say the gap persists partly because nobody involved is registering it as a cost.",
+   "caution": "Cross-sectional dyadic data, and the authors themselves note the models explained limited variance. The discrepancy result is counterintuitive and should be presented as a finding to explain, not a conclusion."
+  },
+  {
+   "doi": "10.1007/s10508-026-03566-3",
+   "category": "priority",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L10 Predictors of Teen Sex",
+   "finding": "Descriptive cohort study of how U.S. adolescents actually begin sexual activity, addressing the fact that most research centres penile–vaginal sex and overlooks everything else. Data come from the QuaranTeen Health study, an online cohort of 13–17-year-olds surveyed five times over 24 months; the analytic sample was the 924 participants reporting no engagement in any of five behaviours at baseline. Among the 267 initiators (29%), the most common first behaviours were fingering, oral and penile–vaginal sex all in one observation interval (22.8%), fingering and oral sex together (18.7%), fingering alone (17.5%), and oral sex alone (10.4%). By 24 months, 33% of those still under observation had engaged in fingering or oral sex and 25% in penile–vaginal sex. Sex with toys and penile–anal sex were less common and usually paired with other behaviours. Most initiators reported one activity or combination and did not add more during observation.",
+   "why": "Your <b>Predictors of Teen Sex</b> and <b>Giving “The Talk”</b> slides work with a single milestone, and the age-6–8 script is “penis entering vagina.” These data say <b>fingering and oral sex preceded or accompanied intercourse</b> for most initiators, and that a third had done one of those by 24 months against a quarter for intercourse. That changes what “first time” means in class and gives your teen-pregnancy and contraception material a more accurate base rate to sit on.",
+   "caution": null
+  },
+  {
+   "doi": "10.1007/s10508-026-03553-8",
+   "category": "priority",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L16 BDSM",
+   "finding": "Study of 3,904 Chilean adults comparing the two ways researchers identify BDSM practitioners — self-identification versus reported frequency of BDSM practices — against measures of sexual behaviour and sexual function (International Index of Erectile Function, Female Sexual Function Index). Practice frequency identified <b>nearly twice as many practitioners</b> as self-identification, and although the two criteria correlated positively, the overlap was small. Compared with people who did not self-identify, those classified by practice frequency reported more frequent BDSM-specific activities, greater pleasure from them, and — especially among high-frequency practitioners — <i>better</i> sexual function. Self-identification captured a smaller group, was less sensitive to differences in behaviour and function, and was associated with reduced reports of sexual pain among women. The authors conclude the two criteria capture distinct things and both should be used.",
+   "why": "Your <b>BDSM</b> slide opens with “Practiced by 8% of Americans,” and this is exactly the number that moves depending on how you ask — practice frequency found about twice as many people as asking whether they identify as practitioners. That is a prevalence lesson and a methods lesson in one, and it supports the rest of your deck: the high-frequency group had <b>better</b> sexual function, which backs your “BDSM ≠ Dysfunctional” slide with newer data from a large general-population sample.",
+   "caution": null
+  },
+  {
+   "doi": "10.1080/0092623x.2026.2749654",
+   "category": "priority",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L4 Sex and Gender · L9 Sexual Function",
+   "finding": "Finnish population-based survey from 2019 (N = 8,589) comparing sexual function and sexual distress across sexual and gender minorities and against the heterosexual and cisgender population, including subgroups usually too small to study separately. Sexual distress was <b>highest among bisexual men and women</b> and lowest among asexual women, emerging-identity men and heterosexual men. Sexual desire was highest among bisexual women and gay men, lowest among asexual men and women. Lesbian women had the highest sexual arousal and satisfaction and the lowest rates of pain and orgasm difficulties of all women. Gay, asexual and emerging-identity men experienced less early ejaculation than heterosexual men. Sexual distress did not differ significantly between cisgender and gender-minority people, although trans men and trans women had the highest means. The authors found no indication that queer, pansexual, demisexual, non-binary or asexual people have more sexual function problems than the majority.",
+   "why": "Your <b>gender similarity hypothesis</b> and <b>orgasm gap</b> material compares men and women, and your function material (vaginismus 5–10%, premature ejaculation 35%) is implicitly heterosexual. This is a population-based set of comparisons across the whole spectrum, and two results are directly teachable: <b>lesbian women had the best outcomes of any group of women</b>, which is the orgasm-gap argument shown from a different angle, and <b>bisexual people had the highest distress</b>, which is the finding students least expect and which the minority-stress literature explains.",
+   "caution": null
+  },
+  {
+   "doi": "10.1007/s10508-026-03580-5",
+   "category": "priority",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L1 Sex Research · L2 Methods",
+   "finding": "A direct test of whether large-language-model output can pass as human survey data, using four DeepSeek models of increasing parameter count in two sexuality research contexts. First, whether the models reproduce the sex difference in jealousy (Buss et al., 1992): only the highest-level model produced a significant, theory-consistent sex difference, and the lower models failed. Second, whether they rate safewords as more important for pick-up play than for BDSM between romantic partners (Tarleton et al., 2025): one of four models replicated the human effect, while the highest-level model produced homogeneous responses in which nearly all “participants” called safewords extremely important in both contexts. DeepSeek also had particular difficulty reflecting assigned demographics on select-all-that-apply items, sometimes selecting every option. The authors conclude that although the models generally failed to mirror human results, LLM responses to closed-ended questions would be <b>hard to detect at the individual-response level</b> when mixed in with human data — and that LLM costs are far below typical survey compensation.",
+   "why": "This is the methods item of the month for your course specifically, because it was run on <b>sexuality measures</b>. Your <b>history of sex research</b> lecture spends time on why Kinsey's sampling mattered and on self-report problems; this is the current version of that problem. The teaching point is the asymmetry: the models were <b>bad at reproducing findings but hard to catch</b>, and cheaper than paying participants — which tells students something concrete about why published survey results need scrutiny.",
+   "caution": null
+  },
+  {
+   "doi": "10.1007/s10508-026-03560-9",
+   "category": "priority",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L11 Sex Over Time · L12 Satisfaction",
+   "finding": "Dyadic analysis of 953 older opposite-sex couples followed over five years in the National Social Life, Health, and Aging Project (mean age 70.6, SD 7.9), testing actor and partner effects of the Big Five on sexual frequency, sexual and relational quality, and sexual dysfunction. Both one's own and one's partner's <b>conscientiousness</b> predicted more frequent sex and greater physical and emotional relationship quality. Neuroticism predicted more sexual problems and lower satisfaction. Both partners' agreeableness predicted more satisfying sex and relationships. Own extraversion predicted higher sexual and relational satisfaction and fewer problems, but partner extraversion effects were largely non-significant. Both actor and partner <b>openness</b> were related to <i>poorer</i> evaluations of sex and relationships, with limited association to sexual problems. Some gender differences emerged, with more nuanced partner effects for women, and most associations wavered in strength over time.",
+   "why": "Your <b>Sex Over Time</b> slides stop at sexual habituation and serial monogamy; sexuality in the seventies is a gap in the deck. This fills it with a large five-year dyadic sample, and the openness result is the one worth the slide: <b>openness predicted worse</b> sexual and relationship evaluations for both partners, which runs against the usual story and against your BDSM slide's finding that practitioners are higher in openness. Conscientiousness being the strongest positive predictor is also the opposite of what students guess.",
+   "caution": "Correlational panel data, and the authors note most associations wavered in strength across the five years. Opposite-sex couples only."
+  },
+  {
+   "doi": "10.1111/pere.70106",
+   "category": "updates",
+   "courses": [
+    "PSY157",
+    "PSY175"
+   ],
+   "lectures": "L10 Stresses and Strains · L12 Four Horsemen",
+   "finding": "Three studies separating the relational consequences of anger from those of contempt in romantic conflict. In Study 1 (N = 276), participants recalled a conflict in which they felt either anger or contempt. Anger was associated with verbal attack and coercion, which were weakly and <i>positively</i> associated with relationship satisfaction; contempt was linked to partner derogation and social exclusion, which were associated with lower satisfaction. Study 2 (N = 363) replicated this across diverse conflict types: anger related mainly to verbal attack and coercion goals but <b>not to divorce intentions</b>, whereas past and current contempt related to derogation, exclusion, lower relationship quality and stronger divorce intentions. Study 3 experimentally induced conflict in 60 couples: severe conflicts uniquely amplified contempt but not anger, and post-conflict contempt was strongly predicted by pre-existing levels of anger and contempt — suggesting contempt reflects accumulated disposition rather than a reaction to the conflict at hand.",
+   "why": "Gottman's four horsemen treat criticism, stonewalling, defensiveness and contempt as a set, and your <b>Signs of Relationship Disasters</b> slide presents contempt alongside the others. This isolates it: <b>anger did not predict divorce intentions and contempt did</b>, and severe conflict amplified only contempt. The Study 3 result is the one to put on the slide — contempt in a given argument was predicted by what people already carried in, not by how bad that argument was, which is why Gottman can call it in five minutes.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/pspp0000623",
+   "category": "updates",
+   "courses": [
+    "PSY157",
+    "PSY170",
+    "PSY175"
+   ],
+   "lectures": "L4 Sex and Gender · L1 Gender Differences",
+   "finding": "Preregistered analysis of whether gender differences in human values grow or shrink as countries become more gender-equal — the “gender-equality paradox” — using a novel value-based gender-typicality measure and European Social Survey data from 2002 to 2023 (34 countries, N = 439,389). Confirmatory analyses found that men <i>and</i> women both reported significantly lower male value-based typicality in countries with higher gender equality; single-value analyses showed the same, with men's and women's values shifting in the <b>same direction</b> as a function of equality. Trends varied by region: Nordic and Western European countries generally showed decreases in male typicality while post-Communist countries showed increases. The overall gender difference in the composite was smaller in 2023 than in 2002, though the effect of time was non-significant for both genders. The authors conclude the results did not support the gender-equality paradox in the domain of values, and that the real paradox may be <b>methodological confusion between cross-level and country-level relationships</b>.",
+   "why": "Your <b>Cultural explanation</b> slide makes the testable prediction that as cultures change, gender differences should shrink — and your <b>Big Picture</b> slide already says differences have decreased, “especially in more gender-equal countries.” The gender-equality paradox is the standard counterargument to that, and this preregistered analysis of 439,389 people across 34 countries did not find it for values. The methodological point is worth a line too: much of the paradox literature may confuse country-level with individual-level relationships.",
+   "caution": "This is values, not sexual behaviour, so it supports rather than settles your slide. The paradox literature is contested; present this as strong evidence on one side."
+  },
+  {
+   "doi": "10.1080/00224499.2026.2749072",
+   "category": "updates",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L16 Fetishes · L9 Consent",
+   "finding": "Study of aggressive sexual fantasies (ASF) assessed both cross-sectionally (N = 422, mean age 28.1) and across a 14-day experience-sampling period (n = 230). Eighty-seven percent of participants reported having experienced an aggressive sexual fantasy at least once in their lives; 11% reported one during the sampling period. Higher lifetime ASF was associated with psychopathy, violent pornography consumption, sexual interest in sadism, and interactions between hypersexuality and sexual-abuse experiences, Machiavellianism and sadism interest. Sexual interest in sadism positively predicted ASF during the sampling period, but <b>only in men</b>. Lifetime ASF was the strongest predictor of sexual aggression and mediated the cross-sectional associations between sadism interest, hypersexuality and violent pornography consumption and sexual aggression — supporting ASF as a cognitive risk factor partially independent of sexual interest itself.",
+   "why": "Your <b>Explaining Kinks</b> slide proposes that BDSM can arise from associating sex with punishment, and your <b>BDSM = theatre and fantasy</b> slide carefully separates the fantasy of pain from actual harm. This is the line where that separation stops holding, and the numbers let you draw it honestly: <b>87% have had an aggressive sexual fantasy</b>, so the fantasy itself is not the risk marker — what predicted aggression was fantasy frequency combined with psychopathy, sadism interest and violent pornography. That protects your BDSM-is-not-dysfunctional message while giving the real risk profile.",
+   "caution": "Convenience sample with self-reported sexual aggression as the outcome, and the mediation is cross-sectional. Treat the 87% figure as the headline and the predictors as associations."
+  },
+  {
+   "doi": "10.1080/00224499.2026.2749095",
+   "category": "updates",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L9 Consent · L16 Frotteurism",
+   "finding": "Prevalence study of sexual exploitation among ridehailing, robotaxi and taxi passengers, using a ridehailing-adapted Sexual Experiences Survey–Victimization framework covering five categories of nonpermissive experience: technology-facilitated, noncontact, nonpenetrative contact, penetrative contact, and verbal pressure or manipulation. In November–December 2025, 638 U.S. adults who had used Uber, Lyft, Waymo or taxis completed a quota survey. Overall, <b>57.2% reported at least one sexually exploitative experience associated with ridehailing versus 31.9% for taxis</b>. Category rates were likewise higher for ridehailing: 35.0% vs 15.1% technology-facilitated, 19.6% vs 10.9% nonpenetrative contact, 14.7% vs 9.0% verbal pressure, and 5.5% vs 3.0% penetrative contact. The higher ridehailing prevalence persisted among respondents who used both modes after adjusting for how often they used each. The most frequently reported behaviours within categories were similar across modes.",
+   "why": "Your <b>Frotteurism</b> slides use the nightclub observation study — 80% of visits, 1,000+ cases, offenders ejected 0.3% of the time — to make the point that unwanted contact is routine and unpoliced. This is the same argument in a setting every student uses, with a <b>behaviourally specific survey instead of company case counts</b>, and the comparison with taxis is what makes it a finding rather than a number. It also strengthens your consent material by moving it out of the party context.",
+   "caution": "Self-report quota sample of 638; “exploitative experience” spans a wide range from technology-facilitated to penetrative contact, so quote the category rates rather than the 57% headline alone."
+  },
+  {
+   "doi": "10.1080/00224499.2026.2749083",
+   "category": "updates",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L9 Consent · L2 Body Image",
+   "finding": "Survey study of consensual unwanted sex — consenting to sexual activity one does not want — and its association with body-related harm, in two samples: cisgender heterosexual women (N = 491) and queer women and gender-expansive individuals (N = 529). Seventy percent of participants had ever consented to unwanted sex, and it was more common among queer women and gender-expansive participants than cis/het women. There was a significant indirect effect of consensual unwanted sex on body dissatisfaction <b>via self-objectification</b>, in both samples, and sexual/gender identity did not change that pathway. Frequencies of the various reasons for consenting were similar across groups, and only <b>avoidance reasons</b> — consenting to prevent an undesired outcome rather than to achieve a desired one — were associated with greater self-objectification and body dissatisfaction.",
+   "why": "Your <b>Sexual Consent</b> slide is one of the thinnest in the deck, and your orgasm-gap explanation already names body shame and prioritizing the partner. This connects them in a direction the lecture does not currently run: consenting to unwanted sex <b>predicted later body dissatisfaction</b>, through self-objectification. The actionable distinction is reason-specific — consenting <i>to avoid</i> something carried the harm, consenting <i>to get</i> something did not — which is a much more teachable consent lesson than “just say no.”",
+   "caution": null
+  },
+  {
+   "doi": "10.1007/s10508-026-03578-z",
+   "category": "updates",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L1 Methods · L9 Sexual Attitudes",
+   "finding": "Two studies on the construct validity of the Brief Mosher Sex Guilt Scale, the most recent and most widely used version of the standard sex-guilt measure, asking whether its items track sexual guilt or simply sexual conservatism. In Study 1 the BMSGS correlated with sexual conservatism scales <b>significantly more strongly</b> than with a face-valid sex guilt scale. In Study 2 the BMSGS significantly predicted pornography use even after controlling for conservatism, so it does carry predictive value beyond conservative values — but it did not consistently predict sexual precautions, orgasm frequency or sexual pain. The authors call for more careful attention to the construct validity of the Mosher scales and to the concept of sex guilt itself.",
+   "why": "Relevant to your <b>purity culture</b> and shame material and to the methods thread in Lecture 1. Sex guilt is a construct students take for granted, and the most-used instrument for it appears to measure <b>conservatism more than guilt</b> while failing to predict most of the sexual outcomes guilt is supposed to cause. Useful as a worked example of construct validity — a scale can predict something real (porn use) while not measuring what its name claims.",
+   "caution": null
+  },
+  {
+   "doi": "10.1037/sgd0000976",
+   "category": "updates",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L4 Sex and Gender",
+   "finding": "Study of 989 transgender and gender-diverse people living in the United States in 2025, examining how interpersonal and structural sources of gender identity affirmation and denial relate to health and well-being. Participants reported affirmation and denial from family, from partners and friends, and from professionals and institutions. Structural indicators included state-level gender-affirming care “shield” laws, laws restricting gender-affirming pronouns, and community attitudes. Participants living in states with <b>proposed or enacted restrictions on gender-affirming pronoun use reported lower happiness and life satisfaction</b>, even after accounting for interpersonal affirmation and denial. Greater structural denial was also associated with greater identity denial from family and from professionals and institutions, which helped explain the associations between structural denial and poorer health and well-being.",
+   "why": "Your <b>Sex and Gender</b> lecture covers the types of sex and gender and uses intersex conditions and the Quigley scale, with gender identity as the last item on the list. Trans well-being is not on the board. This is a large 2025 U.S. sample with a result that is specific enough to teach: <b>the policy environment predicted well-being over and above how people were treated by the people around them</b>, and part of the path ran through families becoming less affirming. Note the policies only had to be <i>proposed</i>.",
+   "caution": "Cross-sectional, so the structural associations are not causal estimates. This is a politically contested area — pair it with the methodological critique of the PATHWAYS trial below so students see both the well-being evidence and the live argument about treatment evidence."
+  },
+  {
+   "doi": "10.1080/0092623x.2026.2752383",
+   "category": "updates",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L1 Methods · L4 Sex and Gender",
+   "finding": "A methodological critique of PATHWAYS, the first randomized controlled trial to evaluate puberty suppression in youths with gender incongruence, asking whether the trial's design permits a comprehensive safety assessment. The authors argue that although RCTs are the gold standard for establishing <i>effectiveness</i>, their capacity to detect and characterize <i>harm</i> is limited, and they challenge the assumption that evidence-certainty frameworks built for effectiveness generalize to harm. They distinguish randomization's role in estimating intended benefits from its role with unintended harms, for which confounding by indication is typically not the main threat to validity. They identify specific design features — modest sample size, short follow-up, restrictive eligibility criteria, intention-to-treat analysis and uninformative Bayesian priors — as likely to limit detection of harms that are rare, delayed, developmentally contingent or unexpected, and conclude that comprehensive safety assessment requires multiple complementary evidence sources.",
+   "why": "Your Lecture 1 teaches why sex research matters and walks through Freud, Kinsey, Mead and Masters and Johnson as a story about method improving. This is the live version of that story, and the argument is genuinely teachable independent of the topic: <b>an RCT is built to detect benefit, not harm</b>, and the design choices that make it good at one make it bad at the other. That generalizes to drug trials and psychotherapy research alike.",
+   "caution": "This is a contested literature and the authors argue one side of it. Present the methodological argument — RCTs are poorly powered for rare and delayed harms — rather than any conclusion about the treatment, and pair it with the identity-affirmation study above so the lecture carries both."
+  },
+  {
+   "doi": "10.1007/s10508-026-03552-9",
+   "category": "updates",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L8 Symmetry and Averageness",
+   "finding": "Geometric morphometric analysis of sexual dimorphism in facial shape and skin colour across four sub-Saharan African populations (Cameroon, Mauritania, Senegal and Sudan), testing whether masculinized facial morphology is consistently associated with darker skin, as the influence of sex hormones on pigmentation would predict. Dimorphism varied significantly in both shape and colour across populations: Sudan showed the strongest facial shape dimorphism while Cameroon and Mauritania showed less pronounced differences, and Senegal showed the highest skin-colour dimorphism with men notably darker than women. An unexpected pattern appeared in Cameroon and Mauritania, where the <b>most morphologically masculine men had lighter skin</b> than their less facially masculine peers — the opposite of the expected direction. The authors discuss a possible compensatory mechanism offsetting the social or reproductive costs of hypermasculinity.",
+   "why": "Your attractiveness material runs on symmetry, averageness and the waist-to-hip ratio, all presented as cross-culturally stable. This is a useful corrective on the masculinity half: the shape–pigmentation relationship <b>varied by population and reversed in two of four</b>, which is hard to square with a single hormonal mechanism. It also supplies non-Western samples, which the attraction literature your slides draw on badly needs.",
+   "caution": "Four populations, morphometric data, and the compensatory explanation is the authors' speculation rather than a tested mechanism."
+  },
+  {
+   "doi": "10.1007/s10508-026-03583-2",
+   "category": "updates",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L9 Porn · L10 Sex Education",
+   "finding": "Scoping review mapping reported positive associations and perceived benefits of pornography use among adolescents and young adults aged 12–25, in a literature that has overwhelmingly emphasized risks. Systematic searches of Web of Science, PubMed, Scopus and ERIC in April 2025 returned 2,771 records, of which 30 peer-reviewed empirical studies published between 1978 and 2025 met inclusion criteria. Across these, participants reported benefits spanning sexual knowledge, affective and emotional experiences, sexual identity and self-image, relational communication, sexual functioning and well-being. Gender, sexual identity, age, sexual experience and sociocultural variables were identified as key factors shaping variation in these reported outcomes. The review calls for pornography literacy education grounded in adolescents' lived experiences, and for longitudinal and comparative research.",
+   "why": "Your <b>Effects of Porn</b> slide already makes the pivot — “Porn is becoming the new sex education” — and this is the evidence base for the half of that claim students find surprising: across 30 studies young people reported gains in <b>sexual knowledge, identity and partner communication</b>, with sexual-minority youth especially citing identity benefits. It supports a literacy framing over an abstinence framing in Lecture 10.",
+   "caution": "Contested literature, and a scoping review of self-reported perceived benefits is not evidence of effects. Pair it with the violent-pornography prevalence study and the masturbation-mediation reanalysis below so the lecture presents both directions."
+  },
+  {
+   "doi": "10.1080/00224499.2026.2768245",
+   "category": "updates",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L9 Porn · L11 Sexual Satisfaction",
+   "finding": "A review and reanalysis addressing the influential claim that the link between frequent pornography use and poorer relational outcomes is an artifact of masturbation frequency — the view that pornography and masturbation go together, masturbation and relational outcomes go together, and the pornography–outcome association is therefore spurious. The author reviews that perspective against a less well-known alternative in which masturbation is instead a <b>mediating link</b> between pornography use and lower relational outcomes, and argues the existing research base is more consistent with the alternative. The article then presents additional analyses using data recently published in the same journal and collected by independent authors, supporting masturbation frequency as a mediator between pornography use frequency and lower sexual satisfaction in romantic relationships.",
+   "why": "Your <b>Effects of Porn</b> slide asks the question but your deck does not resolve the mechanism, and the artifact explanation is the one students most often encounter online. This is the counterargument, and it matters for how you phrase the slide: <b>mediator and artifact make opposite predictions</b> about whether reducing pornography use would change anything. Teach it as the live disagreement it is — and read it next to the positive-experiences review above.",
+   "caution": "Strongly contested literature, and this author is a leading advocate of one side. The reanalysis is of other researchers' published data, which is a strength, but the design is cross-sectional and mediation cannot establish the causal order."
+  },
+  {
+   "doi": "10.1007/s10508-026-03645-5",
+   "category": "examples",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L11 Adult Development · L12 Satisfaction",
+   "finding": "Longitudinal study of 662 adults in polyamorous relationships, each reporting on two concurrent partners, testing whether fulfilment of sexual ideals — the traits desired in a sexual partner and the characteristics of an ideal sexual experience — relates to sexual and relationship quality when need fulfilment can be spread across partners. Surveys were completed at baseline (n = 662) and 12 months later (n = 214), analysed with multilevel modelling for within- and between-partner associations. Participants reported <b>high</b> sexual ideal fulfilment across partners. Greater fulfilment with a given partner was associated with higher sexual and relationship quality in that specific relationship, and for primary partners the fulfilment–satisfaction link persisted over time. Cross-partner analyses were mixed: in most cases, fulfilment with one partner was associated with <i>slightly lower</i> sexual and relationship quality in the concurrent relationship.",
+   "why": "Polyamory does not appear anywhere in the three decks, and your <b>Adult Sexual Development</b> lecture covers casual sex, FWB, cohabitation and marriage as the full set of options. This is a well-designed longitudinal study with the kind of result that makes a lecture: the “diversify your needs” logic <b>worked within each relationship but showed a small cost across them</b>, which is a sharper finding than either the pro or anti framing students arrive with.",
+   "caution": "Heavy attrition between waves (662 to 214), and the cross-partner associations were small and mixed."
+  },
+  {
+   "doi": "10.1080/00224499.2026.2752099",
+   "category": "examples",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L11 Adult Development · L9 Consent",
+   "finding": "Nationally representative cross-sectional web survey of 2,935 U.S. young adults aged 18–34, administered through NORC, measuring provision of sexual acts and materials for pay (SAMP) with a validated behaviourally specific 10-item index rather than the single item prior work has relied on. Over a third — <b>36%</b> — reported providing SAMP at some point. Of those, 22% first did so as minors and 65.5% reported coercion. Prevalence differed by gender, sexuality, race, education, employment, income and parenthood. Participants who had provided SAMP had higher odds of depression, PTSD, problematic substance use, rape victimization, childhood adversity and discrimination, and lower social support. The authors argue SAMP is more common than assumed and spans a spectrum from agency to victimization.",
+   "why": "Sex work is on your Lecture 1 syllabus slide as a course topic, and this is the current U.S. prevalence figure with a properly behavioural measure — <b>36%, against the much lower numbers single-item surveys produce</b>, once photos and virtual material are counted alongside in-person acts. The two sub-figures are what make it teachable: 22% started as minors and 65.5% reported coercion, which is the spectrum-of-agency point stated in numbers rather than asserted.",
+   "caution": "Cross-sectional self-report, so the mental-health associations are not causal. The broad SAMP definition is why the prevalence is high — state the definition when you give the number."
+  },
+  {
+   "doi": "10.1007/s10508-026-03562-7",
+   "category": "examples",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L8 Attraction · L3 Attraction",
+   "finding": "Survey study of 206 participants examining how beliefs about a romantic partner's body odour relate to relationship quality, controlling for the partner's other traits. Thinking of a partner's odour as pleasant mattered specifically for <b>sexual intimacy</b>, above and beyond other traits. The authors also provide preliminary evidence for a two-path model: the mere evaluation of a partner's body odour was associated with feelings of <i>safety</i> and with <i>sexual arousal</i>, which in turn predicted greater emotional and sexual intimacy respectively.",
+   "why": "Your attraction slides cover gaze, pupil size, walking style and voice — every nonverbal channel except smell, which is the one students are most curious about. This gives you the olfactory entry at relationship level rather than the usual t-shirt-sniffing studies, and the two-path split is the teachable part: pleasant odour routed to <b>safety → emotional intimacy</b> and to <b>arousal → sexual intimacy</b>, two different outcomes from the same cue.",
+   "caution": "N = 206 cross-sectional survey about <i>beliefs</i> regarding a partner's odour, not measured odour. Preliminary by the authors' own description."
+  },
+  {
+   "doi": "10.1080/00224499.2026.2764754",
+   "category": "examples",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L9 Sexual Behavior · L4 Gender",
+   "finding": "Online survey of 828 male-identified participants (mean age 39.6) who had at least one female sexual partner, testing which psychological factors distinguish men who use sex toys with female partners from those who do not, and men who enjoy that use from those who do not. Multivariate and discriminant function analyses found sex toy users showed <b>less conformity to masculine norms, fewer precarious manhood beliefs, lower hostile and benevolent sexism, and greater genital self-image and sexual esteem</b> than non-users. Among users, those who enjoyed the practice had lower masculine conformity, fewer precarious manhood beliefs and lower sexism alongside greater sexual esteem than non-enjoyers, while genital self-image did not differ. Hierarchical logistic regressions indicated sexual esteem — but not genital self-image — predicted use of phallic-style toys.",
+   "why": "Your <b>Sexual Behavior</b> lecture covers manual technique, oral sex and positions, and sex toys appear only in passing. This connects the behaviour to your Lecture 4 material on masculinity and the sexual double standard, and the ordering is the useful part: <b>sexism and precarious manhood beliefs tracked both use and enjoyment, while genital self-image dropped out</b> once enjoyment was the question. It is a concrete demonstration that masculine ideology constrains men's own sexual options, which is a harder point to make with the usual examples.",
+   "caution": null
+  },
+  {
+   "doi": "10.1007/s10508-026-03613-z",
+   "category": "examples",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L5 Menstruation · L11 Sex Over Time",
+   "finding": "Qualitative phenomenological study, conducted March to July 2025, of 15 women at least one year after surgical menopause — oophorectomy or abrupt cessation of ovarian function, which differs fundamentally from natural menopause because there is no gradual hormonal transition. Semi-structured interviews were analysed using Colaizzi's descriptive phenomenological approach. Four categories emerged: biological and emotional reflections; changes in identity and womanhood; marital relationships and spousal support; and coping strategies and healthcare expectations. The sudden decline in estrogen, androgen and progesterone produced vasomotor symptoms, sleep disturbance, mood change and significant alterations in sexual desire, arousal, orgasm and satisfaction, with many women reporting feelings of lost femininity, accelerated aging and disrupted bodily integrity.",
+   "why": "Menopause is a gap in the deck: Lecture 5 takes the menstrual cycle from menarche through PMS and PMDD and stops, and Lecture 11's timeline ends at habituation and children. This is a small qualitative study, so it is an <b>illustration rather than a statistic</b> — but surgical menopause is the clean case for teaching the hormonal contribution to desire and arousal, because the transition is abrupt rather than gradual.",
+   "caution": "⚠️ N = 15 qualitative interviews, single site. Use it for the lived experience and the hormonal logic, not for prevalence or effect size."
+  },
+  {
+   "doi": "10.1080/00224499.2026.2756358",
+   "category": "examples",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L6 Childbirth · L11 Effect of Children",
+   "finding": "Feasibility and preliminary efficacy trial of STORK, the first couple-based online prevention program targeting perinatal sexual challenges through psychoeducation and cognitive-behavioural skill-building. Forty-five woman–man dyads with program access were compared with a matched control sample from mid-pregnancy to three months postpartum. Feasibility was strong: most couples adhered and rated the program highly. Efficacy findings were small-to-moderate and positive for birthing parents, who reported <b>smaller declines in sexual satisfaction and desire and smaller increases in conflict and depressive symptoms</b> than controls, with relationship satisfaction declining less for both parents. Unexpectedly, partners reported <i>greater</i> declines in desire and increases in sexual distress than controls.",
+   "why": "Your <b>Effect of Having Children</b> slides ask what happens to couples and how they can stay happy, and this is an actual tested answer rather than advice. The unexpected result is what earns it a place: the program <b>helped birthing parents and appeared to make things worse for partners</b>, which is a good illustration of why interventions get tested rather than assumed, and a natural pairing with your medicalization-of-birth material.",
+   "caution": "⚠️ N = 45 dyads with a matched rather than randomized control, and the authors describe efficacy as preliminary. The adverse partner finding is based on small numbers."
+  },
+  {
+   "doi": "10.1007/s10508-026-03576-1",
+   "category": "examples",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L6 Childbirth · L11 Effect of Children",
+   "finding": "Qualitative study of how first-time mothers make sense of postpartum body image and sexual intimacy, based on semi-structured online interviews with 23 first-time mothers analysed with inductive qualitative content analysis. Three interrelated themes emerged. First, changes in body image and maternal identity, where bodily changes sometimes undermined self-confidence but were also reinterpreted as meaningful markers of motherhood. Second, postpartum sexuality and intimacy with a partner, characterized by reduced desire and difficulty resuming sexual activity shaped by fatigue, expectation of pain, partner communication and non-coital intimacy. Third, social and healthcare interactions, including cultural and religious norms such as the <b>“forty days” postpartum period</b>, limited household privacy, and the absence of proactive sexual health discussion in healthcare encounters.",
+   "why": "Your childbirth lecture is thoroughly biomedical — epidural rates, C-section rates, episiotomy — and postpartum sexuality does not appear. This supplies the other half, and the cross-cultural detail makes it more than a list of symptoms: the <b>“forty days” norm</b> and household privacy shaped when and how couples resumed sex at least as much as recovery did. It also names something your medicalization slide implies, which is that clinicians did not raise sexual health at all.",
+   "caution": "⚠️ N = 23 qualitative interviews in one cultural context. Use the themes, not as prevalence."
+  },
+  {
+   "doi": "10.1007/s10508-026-03518-x",
+   "category": "examples",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L5 Menstruation · L1 Sexual Literacy",
+   "finding": "Systematic content analysis of AI-generated images for sexual and reproductive health communication, using menstruation as the test case. The design crossed 15 AI image generators, 2 user accounts per generator, 5 menstruation-related prompts, 2 prompt languages and 2 images per prompt, producing 600 outputs in autumn 2025, all manually coded with a reliability-tested codebook. In <b>20.0% of cases the prompt produced no image at all</b>, only text output. Where images were generated, <b>78.1% had visual or textual flaws</b>. Diversity was lacking on some human attributes such as body type but not others such as skin tone. Stereotypical depictions of women occurred but were not predominant. Common menstruation symbols (blood, pain) appeared, but most images conveyed a neutral or positive rather than negative portrayal. The authors conclude initial outputs are often unsuitable without targeted refinement.",
+   "why": "Your Lecture 1 case for sex research is a literacy argument — the freshman poll where 30% believed in doubling up condoms. This is that argument applied to the images students will actually encounter, and the refusal rate is the striking number: <b>a fifth of menstruation prompts returned no image</b>, which is a concrete demonstration of how content moderation treats ordinary reproductive health as unsafe. The 78% flaw rate is a useful caution if you or your students ever generate teaching images.",
+   "caution": null
+  },
+  {
+   "doi": "10.1007/s10508-026-03554-7",
+   "category": "examples",
+   "courses": [
+    "PSY175",
+    "PSY157"
+   ],
+   "lectures": "L11 Adult Development · L7 Loneliness",
+   "finding": "Deductive content analysis of discussion threads on two public forums used by self-identified femcels — women who describe themselves as involuntarily celibate — in order to identify the internalizing and externalizing symptoms they report, since research has concentrated almost entirely on incels. The analysis found a <b>high prevalence of internalizing symptoms</b>, most concerning loneliness, low self-esteem, depressed and anxious mood, and suicidal ideation. Externalizing symptoms were far less frequent and mainly involved aggressive affect toward men. The findings echo Brix Rasmussen (2023), who reported that the dominant themes in femcel exchanges concerned psychological distress, particularly depressive and anxious symptoms.",
+   "why": "Your <b>Sex Among Young People</b> slide gives the decline figures — 54% in 1990 down to 38% in 2020 — and treats it as a trend rather than an experience. Involuntary celibacy is absent from the deck even though the incel side of it is culturally everywhere. The contrast is the teaching point: femcel forums were <b>overwhelmingly internalizing</b>, with the externalizing content that defines the incel literature being rare, which is a gendered-expression finding students can connect to Lecture 4.",
+   "caution": "⚠️ Qualitative analysis of self-selected public forum posts, so it describes what is said in those spaces, not the population of involuntarily celibate women."
+  },
+  {
+   "doi": "10.1007/s10508-026-03573-4",
+   "category": "examples",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L9 Masturbation · L1 History",
+   "finding": "A historical and theoretical argument that masturbation was widely practised and implicitly celebrated in the Renaissance, against the standard archival reading in which the 1712 tract <i>Onanism; or the Heinous Sin of Self Pollution</i> explains both the censure of masturbation and the proliferation of objects around it. The argument proceeds in four parts: social and medical understandings of “solitary sex” borrowed from Antiquarian theology and Cynic philosophy; a user-centred pornographic theory shared between depictions of tortured medieval saints and Charles Estienne's anatomical figures; a growth in erotic art, particularly depictions of self-excitement; and Giulio Romano's <i>I modi</i> with Pietro Aretino's accompanying sonnets as an expression of licentiousness that was prized rather than merely tolerated.",
+   "why": "Your <b>Manual Sex</b> slide opens with the prevalence figures and the 40-million-year primate point, and your Lecture 1 history runs Freud → Kinsey → Mead → Masters and Johnson. This fills in what came before Freud, and it inverts the usual story: the shame narrative students assume is <b>timeless turns out to be traceable to a specific eighteenth-century tract</b>, with the Renaissance looking rather different. Good material for the opening lecture's myth-busting exercise.",
+   "caution": "A humanities argument, not an empirical study — use it as historical framing."
+  },
+  {
+   "doi": "10.1007/s10508-026-03557-4",
+   "category": "updates",
+   "courses": [
+    "PSY175"
+   ],
+   "lectures": "L9 Sexual Shame · L10 Sex Education",
+   "finding": "Cross-sectional survey of 345 religious disaffiliates — predominantly White cisgender women from Christian backgrounds, particularly Evangelical and Latter Day Saints traditions, aged 19–77 — testing whether the <i>developmental timing</i> of purity culture exposure predicts later sexual outcomes, which no prior study had examined. Participants completed measures of purity culture beliefs, sexual shame and sexual satisfaction and recalled the ages and duration of their religious affiliation. Multiple regression with robust standard errors identified <b>early adolescence</b> as the significant window: exposure then was associated with higher purity beliefs and higher sexual shame. Bootstrapped mediation found purity beliefs partially mediated the path from early-adolescent exposure to sexual shame, while sexual shame <b>completely</b> mediated the path from purity beliefs to sexual satisfaction. The authors conclude early adolescence is a sensitive period for internalizing purity messaging and that interventions targeting shame may be the effective lever.",
+   "why": "Your <b>Explaining Orgasm Gap</b> slide names body and sex shame as more common in women but gives it no origin, and your Lecture 10 sex-education material compares abstinence and comprehensive approaches without following the consequences into adulthood. This does both: it locates a <b>sensitive period in early adolescence</b> and shows the whole effect on satisfaction running through shame, which means the beliefs themselves were not what mattered once shame was accounted for. That is a precise and teachable mediation result.",
+   "caution": "Cross-sectional with retrospective recall of ages, and the sample is predominantly White women who have left their religion, so it speaks to disaffiliates rather than to religious populations generally."
+  }
+ ],
+ "narrative": {
+  "intro": "Every item below carries a real DOI pulled from Crossref, Europe PMC or OpenAlex. Nothing here is reconstructed from memory. Where an abstract was unavailable, that is stated rather than guessed at.\n\nThis window runs from **25 October to 3 December** — 39 days, deliberately starting where the October review stopped so nothing falls between the two. It returned 254 new articles, 92 of which are flagged below (36%, matching October's density). None had been reported before: the overlap with `seen_dois.json` was zero.\n\nEach article appears in exactly one category, and once, under the course it serves most directly — any other course it touches is noted on the line.",
+  "cross_course": [
+   {
+    "doi": "10.1037/rev0000660",
+    "serves": "PSY157 L2 (research methods) — and a caution on a dozen APIM items in this very report"
+   },
+   {
+    "doi": "10.1037/pspi0000536",
+    "serves": "PSY170 L11 (social norms in persuasion) and PSY157 L4 (social cognition)"
+   },
+   {
+    "doi": "10.1177/01461672261493666",
+    "serves": "PSY170 L2 (interview bias) and PSY157 L4 (implicit associations)"
+   },
+   {
+    "doi": "10.1037/pspi0000534",
+    "serves": "PSY175 L9 (orgasm gap) and PSY157 L6 (power and interdependence)"
+   },
+   {
+    "doi": "10.1037/pspp0000623",
+    "serves": "PSY175 L4 (gender differences) and PSY170 L1 (measurement confusion)"
+   },
+   {
+    "doi": "10.1016/j.copsyc.2026.102497",
+    "serves": "PSY170 L11 and L13, PSY157 L5 (how AI reaches the message and the audience)"
+   },
+   {
+    "doi": "10.1177/01461672261506408",
+    "serves": "PSY170 L11 (source characteristics) and PSY157 L4 — pairs with the sacred-values study"
+   }
+  ],
+  "coverage": [
+   "**No abstract available for 33 items**, concentrated in *Nature Reviews Psychology* (13 — research-highlight pieces with no abstract deposited anywhere), *Current Opinion in Psychology* (8, Elsevier), *Psychology of Sexual Orientation and Gender Diversity* (4, APA) and *The Leadership Quarterly* (4, Elsevier). Titles and authors were captured; retrieve through the library if a title looks essential.",
+   "**Abstract coverage reached 87% this window** (221 of 254), up from 82% in October. Europe PMC supplied the most (122), then Crossref (84) and OpenAlex (15). The cascade is doing its job — Elsevier remains the weak point.",
+   "***Annual Review of Psychology*** and ***Psychological Science in the Public Interest*** published nothing in this window. Expected for both: they run a handful of articles a year. They stay on the list because when they do publish, the work is directly teachable.",
+   "*Current Opinion in Psychology* contributed 31 articles, several carrying 2027 publication dates — these are online-first pieces in a forthcoming issue. Three are flagged below; they are short review essays, useful for framing rather than as cited findings, and each is marked as such."
+  ],
+  "gaps": [
+   "PSY175 lectures **7, 13, 14 and 15** are still absent from the folder. Only 1–6, 8–12 and 16 are present, so matches cannot be proposed for roughly a quarter of that course.",
+   "**Polyamory and consensual non-monogamy** appear nowhere in the three decks. PSY175 Lecture 11 lists casual sex, friends-with-benefits, cohabitation and marriage as the full set of adult options, and this window brought a 662-person longitudinal study.",
+   "**Menopause and sexual aging** are missing. PSY175 Lecture 5 takes the menstrual cycle from menarche to PMDD and stops; Lecture 11's timeline ends at habituation and children. Two items this window land in that hole.",
+   "**Postpartum sexuality** is absent from PSY175 Lecture 6, which is otherwise thorough on the biomedical side (epidural rates, C-sections, episiotomy). Two qualitative studies and one intervention trial this window.",
+   "**Involuntary celibacy** appears in neither PSY175 Lecture 11 nor PSY157 Lecture 7, despite being the frame many students already have for declining youth sexual activity.",
+   "**Negotiation** is barely covered in PSY170 Lecture 8, which treats conflict resolution styles but not bargaining as such."
+  ],
+  "retractions_none": "Nothing qualified this window, which is the expected outcome in most months. Four candidates were considered and rejected. The **40-year role-ambiguity / feedback-seeking loop** failed to replicate within persons across two samples, but that loop is not stated on any slide — it sits in Updates instead, against the “seek support and feedback” advice. The **criterion-weighting** result reverses a classic textbook recommendation for reducing adverse impact, but that recommendation is not on your slides either. The **dyadic-analysis critique** argues that actor/partner decomposition in couple data is unidentifiable, which would affect how several items here should be read — but it is one theoretical paper awaiting rebuttal, not a settled reversal. And the **PATHWAYS methodological critique** is a formal challenge to a trial's ability to detect harm, not a retraction of a finding. A single null result does not clear this bar; it takes a serious replication failure or the reversal of an accepted effect."
+ }
+}

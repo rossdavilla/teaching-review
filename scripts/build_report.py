@@ -33,6 +33,12 @@ def anchor(text):
     return re.sub(r"[^a-z0-9\s-]", "", text.lower()).strip().replace(" ", "-")
 
 
+def md(text):
+    """Curation prose carries <b>/<i> for the HTML page; the report wants Markdown."""
+    text = re.sub(r"</?b>", "**", text or "")
+    return re.sub(r"</?i>", "*", text)
+
+
 def main():
     stamp = sys.argv[1] if len(sys.argv) > 1 else sorted(
         os.path.basename(p)[9:16] for p in glob.glob(os.path.join(ROOT, "data", "curation_*.json")))[-1]
@@ -97,13 +103,12 @@ def main():
                   f"[{it['doi']}](https://doi.org/{it['doi']})  ")
                 A(f"→ **{it['lectures']}**{also}")
                 A("")
-                A(it["finding"])
+                A(md(it["finding"]))
                 A("")
-                why = re.sub(r"</?b>", "**", it["why"])
-                A(f"**Why it matters:** {why}")
+                A(f"**Why it matters:** {md(it['why'])}")
                 A("")
                 if it.get("caution"):
-                    A(f"> ⚠️ **Note.** {it['caution']}")
+                    A(f"> ⚠️ **Note.** {md(it['caution'])}")
                     A("")
 
     # slide-change table, derived from every item whose article touches an existing slide
